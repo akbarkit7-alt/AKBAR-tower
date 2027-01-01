@@ -1,0 +1,2225 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akbar Tower Semarang — Boutique Hotel (Demo v8)</title>
+  <meta name="description" content="Demo website Akbar Tower Semarang berstandar hotel butik bintang 4. Nuansa kayu jati, kopi lokal, tenun batik pesisir, harga nett transparan, dan reservasi langsung.">
+  <meta name="theme-color" content="#1F1D1B">
+  <link rel="canonical" href="https://akbar-tower-demo.example/">
+
+  <!-- Open Graph & Twitter Card -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="Akbar Tower Semarang (Demo)">
+  <meta property="og:title" content="Akbar Tower Semarang — Hotel Butik">
+  <meta property="og:description" content="Ruang istirahat tenang di tengah Semarang dengan sentuhan kopi lokal, batik pesisir, dan pelayanan hangat.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=85">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Akbar Tower Semarang — Hotel Butik">
+  <meta name="twitter:description" content="Konsep website hotel butik bintang 4 di Semarang Selatan (Demo).">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=85">
+
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1600&q=85">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231F1D1B'/%3E%3Ctext x='50%25' y='55%25' font-family='Georgia,serif' font-size='26' fill='%23F7F5F0' text-anchor='middle' dominant-baseline='middle'%3EAT%3C/text%3E%3C/svg%3E">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Hotel",
+        "name": "Akbar Tower Semarang (Demo)",
+        "description": "Demo konsep website hotel butik bintang 4 di Semarang dengan nuansa lokal kopi, batik, dan kuliner pesisir.",
+        "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=85",
+        "telephone": "+622485001234",
+        "email": "reservation@akbartower.com",
+        "priceRange": "Rp 750.000 - Rp 1.950.000",
+        "checkinTime": "14:00",
+        "checkoutTime": "12:00",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Jl. Pandanaran No. 88 (Contoh), Semarang Selatan",
+          "addressLocality": "Semarang",
+          "addressRegion": "Jawa Tengah",
+          "postalCode": "50249",
+          "addressCountry": "ID"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Kapan waktu check-in, check-out, dan aturan late checkout?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Check-in mulai pukul 14.00 WIB dan check-out pukul 12.00 WIB. Pemesanan langsung mendapat gratis late checkout 2 jam hingga 14.00 WIB sesuai ketersediaan. Perpanjangan hingga pukul 16.00 WIB dikenakan biaya Rp 200.000."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Apakah tersedia parkir gratis, valet, dan pengisian daya mobil listrik?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ya, parkir basement dan layanan valet gratis untuk seluruh tamu menginap, dilengkapi stasiun pengisian kendaraan listrik."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bagaimana kebijakan anak, hewan peliharaan, dan merokok?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Anak di bawah 6 tahun gratis berbagi tempat tidur. Seluruh kamar bebas rokok dan tidak diperbolehkan membawa hewan peliharaan."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#F7F5F0',
+            surface: '#EFECE6',
+            ink: '#1F1D1B',
+            muted: '#5E5850',
+            terracotta: '#8C5E3C',
+            line: '#DDD7CB',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --bg-main: #F7F5F0;
+      --bg-surface: #EFECE6;
+      --ink: #1F1D1B;
+      --muted: #5E5850;
+      --accent: #8C5E3C;
+      --border: #DDD7CB;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      font-size: 14px;
+    }
+
+    .skip-link {
+      position: fixed; top: -60px; left: 12px; z-index: 100;
+      background: var(--ink); color: var(--bg-main); padding: 10px 16px; font-size: 12px; transition: top 0.2s;
+    }
+    .skip-link:focus { top: 12px; }
+
+    .btn-book {
+      background-color: var(--accent);
+      color: var(--bg-main);
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+    .btn-book:hover { background-color: #744C2F; }
+    .btn-book:active { transform: scale(0.98); }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.in-view { opacity: 1; transform: translateY(0); }
+
+    .nav-link { position: relative; padding: 4px 0; transition: color 0.2s ease; }
+    .nav-link::after {
+      content: ''; position: absolute; left: 0; bottom: 0; width: 100%; height: 1px;
+      background: var(--ink); transform: scaleX(0); transform-origin: left; transition: transform 0.25s ease;
+    }
+    .nav-link.active::after, .nav-link:hover::after { transform: scaleX(1); }
+
+    .room-card { background-color: var(--bg-surface); transition: transform 0.25s ease, box-shadow 0.25s ease; }
+    .room-card:hover { box-shadow: 0 12px 32px -12px rgba(31, 29, 27, 0.14); }
+    .slider-img { transition: opacity 0.32s ease, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+    .slider-img.fading { opacity: 0.25; }
+    .room-card:hover .slider-img { transform: scale(1.03); }
+
+    .fac-card {
+      background-color: var(--bg-surface);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+      border: 1px solid transparent;
+    }
+    .fac-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border);
+      box-shadow: 0 10px 26px -14px rgba(31, 29, 27, 0.18);
+    }
+
+    .filter-tab { position: relative; padding-bottom: 6px; transition: color 0.2s ease; }
+    .filter-tab::after {
+      content: ''; position: absolute; left: 0; bottom: 0; width: 100%; height: 1.5px;
+      background-color: var(--ink); transform: scaleX(0); transform-origin: left; transition: transform 0.25s ease;
+    }
+    .filter-tab.active { color: var(--ink); font-weight: 600; }
+    .filter-tab.active::after { transform: scaleX(1); }
+
+    .rate-card {
+      border: 1px solid var(--border);
+      background-color: var(--bg-main);
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+    .rate-card.active {
+      border-color: var(--ink);
+      background-color: #fff;
+      box-shadow: inset 0 0 0 1px var(--ink);
+    }
+
+    .pay-tab.active { background-color: var(--ink); color: var(--bg-main); border-color: var(--ink); }
+    .accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.32s ease; }
+
+    .modal-backdrop { opacity: 0; pointer-events: none; transition: opacity 0.24s ease; }
+    .modal-backdrop.open { opacity: 1; pointer-events: auto; }
+    .modal-panel { transform: translateY(12px); transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1); }
+    .modal-backdrop.open .modal-panel { transform: translateY(0); }
+
+    button:disabled { opacity: 0.45; cursor: not-allowed !important; }
+    :focus-visible { outline: 2px solid #8C5E3C; outline-offset: 2px; }
+
+    .hero-title-shadow { text-shadow: 0 2px 24px rgba(18, 16, 14, 0.35); }
+
+    #mobile-sticky-bar { transform: translateY(100%); transition: transform 0.28s ease; }
+    #mobile-sticky-bar.visible { transform: translateY(0); }
+
+    @media (max-width: 767px) {
+      input, select, textarea { font-size: 16px !important; min-height: 44px; }
+      #mobile-sticky-bar { padding-bottom: calc(0.75rem + env(safe-area-inset-bottom)); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { scroll-behavior: auto !important; transition: none !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+    @media print {
+      body * { visibility: hidden; }
+      #receipt-view, #receipt-view * { visibility: visible; }
+      #receipt-view { position: fixed; inset: 0; background: #fff; color: #000; padding: 28px; }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body class="pb-20 md:pb-0">
+  <a href="#kamar" class="skip-link" data-i18n="skipToRooms">Lewati ke daftar kamar</a>
+
+  <!-- HEADER -->
+  <header id="navbar" class="sticky top-0 left-0 right-0 z-40 bg-alabaster/95 backdrop-blur-md border-b border-line">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-3.5 flex items-center justify-between gap-4">
+      <a href="#hero" class="flex flex-col leading-none shrink-0">
+        <span class="font-serif text-2xl sm:text-[26px] tracking-[0.06em] font-medium text-ink">Akbar Tower</span>
+        <span class="text-[11px] text-muted mt-0.5">Semarang • Demo v8</span>
+      </a>
+
+      <nav id="desktop-nav" class="hidden lg:flex items-center gap-7 text-[13px] text-ink" aria-label="Navigasi Utama">
+        <a href="#cerita" class="nav-link" data-i18n="navStory">Cerita</a>
+        <a href="#kamar" class="nav-link" data-i18n="navRooms">Kamar</a>
+        <a href="#galeri" class="nav-link" data-i18n="navGallery">Galeri</a>
+        <a href="#pengalaman" class="nav-link" data-i18n="navFacilities">Fasilitas & Dining</a>
+        <a href="#acara" class="nav-link" data-i18n="navEvents">Acara</a>
+        <a href="#lokasi" class="nav-link" data-i18n="navLocation">Lokasi</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="tel:+622485001234" aria-label="Telepon Resepsionis" class="hidden lg:inline-flex items-center justify-center w-9 h-9 border border-line text-ink hover:bg-surface transition-colors" title="(024) 8500-1234">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/>
+          </svg>
+        </a>
+
+        <div class="hidden lg:flex items-center border border-line text-[12px]" role="group" aria-label="Pilih Bahasa">
+          <button type="button" data-lang-btn="id" data-lang-ctx="desk" onclick="setLanguage('id')" class="px-2.5 h-9 bg-ink text-alabaster transition-colors">ID</button>
+          <button type="button" data-lang-btn="en" data-lang-ctx="desk" onclick="setLanguage('en')" class="px-2.5 h-9 text-ink hover:bg-surface transition-colors">EN</button>
+          <button type="button" data-lang-btn="zh" data-lang-ctx="desk" onclick="setLanguage('zh')" class="px-2.5 h-9 text-ink hover:bg-surface transition-colors">中文</button>
+        </div>
+
+        <button type="button" onclick="openBookingModal()" class="btn-book px-4 sm:px-5 h-9 text-[12px] sm:text-[13px] font-medium whitespace-nowrap">
+          <span data-i18n="navBook">Pesan</span>
+        </button>
+
+        <button type="button" id="mobile-menu-btn" aria-label="Buka Menu" aria-expanded="false" class="lg:hidden w-9 h-9 flex items-center justify-center border border-line text-ink">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path stroke-linecap="square" d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-alabaster border-t border-line px-6 py-5">
+      <div class="flex flex-col gap-1 text-[15px]">
+        <a href="#cerita" class="mobile-link py-2.5 border-b border-line/60" data-i18n="navStory">Cerita</a>
+        <a href="#kamar" class="mobile-link py-2.5 border-b border-line/60" data-i18n="navRooms">Kamar</a>
+        <a href="#galeri" class="mobile-link py-2.5 border-b border-line/60" data-i18n="navGallery">Galeri</a>
+        <a href="#pengalaman" class="mobile-link py-2.5 border-b border-line/60" data-i18n="navFacilities">Fasilitas & Dining</a>
+        <a href="#acara" class="mobile-link py-2.5 border-b border-line/60" data-i18n="navEvents">Acara</a>
+        <a href="#lokasi" class="mobile-link py-2.5 border-b border-line/60" data-i18n="navLocation">Lokasi</a>
+      </div>
+
+      <div class="mt-4 pt-4 border-t border-line flex items-center justify-between gap-4">
+        <a href="tel:+622485001234" class="text-[13px] text-ink underline underline-offset-4">(024) 8500-1234</a>
+        <div class="flex items-center border border-line text-[12px]" role="group" aria-label="Bahasa">
+          <button type="button" data-lang-btn="id" data-lang-ctx="mob" onclick="setLanguage('id')" class="px-3 h-9 bg-ink text-alabaster">ID</button>
+          <button type="button" data-lang-btn="en" data-lang-ctx="mob" onclick="setLanguage('en')" class="px-3 h-9 text-ink">EN</button>
+          <button type="button" data-lang-btn="zh" data-lang-ctx="mob" onclick="setLanguage('zh')" class="px-3 h-9 text-ink">中文</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="relative h-[82vh] min-h-[520px] flex flex-col justify-end">
+    <img
+      src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1600&q=85"
+      srcset="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=760&q=80 760w,
+              https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1280&q=82 1280w,
+              https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1920&q=85 1920w"
+      sizes="100vw"
+      width="1600" height="1067" decoding="async"
+      onerror="this.src='https://placehold.co/1920x1080/1F1D1B/F7F5F0?text=Akbar+Tower+Semarang'"
+      alt="Suasana tenang kamar hotel butik Akbar Tower Semarang"
+      fetchpriority="high"
+      class="absolute inset-0 w-full h-full object-cover object-[center_38%]"
+    >
+    <div class="absolute inset-0 bg-gradient-to-t from-ink/88 via-ink/38 to-ink/10"></div>
+
+    <div class="relative z-10 max-w-6xl mx-auto w-full px-5 sm:px-8 pb-12 sm:pb-16">
+      <p class="text-[13px] text-alabaster/90 mb-2 hero-title-shadow" data-i18n="heroMeta">Hotel Butik • Semarang Selatan</p>
+      <h1 class="font-serif text-alabaster text-5xl sm:text-7xl leading-[1.0] font-normal hero-title-shadow">Akbar Tower</h1>
+      <p class="mt-3 text-alabaster/90 text-[15px] sm:text-lg max-w-lg leading-relaxed hero-title-shadow" data-i18n="heroTagline">
+        Ruang istirahat hangat di tengah Semarang dengan aroma kopi lokal, sentuhan batik pesisir, dan pelayanan yang tenang.
+      </p>
+      <div class="mt-7 flex flex-wrap items-center gap-5">
+        <button type="button" onclick="openBookingModal()" class="btn-book px-6 py-3 text-[13px] font-medium" data-i18n="heroCtaBook">
+          Pesan langsung
+        </button>
+        <a href="#availability" class="text-alabaster text-[13px] border-b border-alabaster/70 pb-0.5 hover:border-alabaster transition-colors">
+          <span data-i18n="heroCtaCheck">Cek ketersediaan</span> ↓
+        </a>
+        <span class="text-alabaster/85 text-[12px] hidden sm:inline" id="hero-price-hint">Mulai Rp 750.000 nett (contoh)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRIP TRUST & ECO -->
+  <div class="bg-ink text-alabaster/90">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-2 text-[12px] flex flex-wrap items-center justify-between gap-2">
+      <span data-i18n="trustStripLeft">Contoh data tampilan: Google 4,6/5 · Sertifikasi Halal & CHSE (ilustrasi)</span>
+      <span class="text-alabaster/70" data-i18n="trustStripRight">Demo Website — Bukan hotel operasional asli</span>
+    </div>
+  </div>
+
+  <!-- PENCARIAN TANGGAL + URL SYNC -->
+  <section id="availability" class="bg-surface border-b border-line">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-5">
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 items-end">
+        <div>
+          <label for="av-checkin" class="block text-[12px] text-muted mb-1" data-i18n="labelCheckin">Check-in</label>
+          <input type="date" id="av-checkin" class="w-full bg-alabaster border border-line px-3.5 py-2.5 text-sm text-ink focus:outline-none focus:border-ink">
+        </div>
+        <div>
+          <label for="av-checkout" class="block text-[12px] text-muted mb-1" data-i18n="labelCheckout">Check-out</label>
+          <input type="date" id="av-checkout" class="w-full bg-alabaster border border-line px-3.5 py-2.5 text-sm text-ink focus:outline-none focus:border-ink">
+        </div>
+        <div>
+          <label for="av-guests" class="block text-[12px] text-muted mb-1" data-i18n="labelGuests">Jumlah tamu</label>
+          <select id="av-guests" class="w-full bg-alabaster border border-line px-3.5 py-2.5 text-sm text-ink focus:outline-none focus:border-ink">
+            <option value="1">1</option>
+            <option value="2" selected>2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+          </select>
+        </div>
+      </div>
+      <div class="mt-3 flex flex-wrap items-center justify-between gap-2 text-[13px]">
+        <p id="av-status" class="text-muted" aria-live="polite"></p>
+        <div class="flex items-center gap-3">
+          <button type="button" onclick="copyShareLink()" id="share-link-btn" class="text-[12px] text-ink underline underline-offset-4 hover:opacity-75" data-i18n="shareSearchBtn">Salin tautan tanggal</button>
+          <span id="av-nights-badge" class="text-ink font-medium">1 Malam</span>
+        </div>
+      </div>
+      <p id="av-error" class="hidden mt-2 text-[13px] font-medium text-red-700 bg-red-50 border border-red-200 px-3 py-2" role="alert"></p>
+    </div>
+  </section>
+
+  <!-- ONE-LINE BEST RATE DIRECT BENEFIT -->
+  <div class="bg-alabaster border-b border-line">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-3.5 text-[13px] text-muted text-center" data-i18n="directLine">
+      Pesan langsung (Best Rate): Lebih hemat dibanding OTA · Minuman selamat datang · Late checkout gratis 2 jam (sesuai ketersediaan) · Wi-Fi cepat
+    </div>
+  </div>
+
+  <!-- CERITA SINGKAT & IDENTITAS SEMARANG -->
+  <section id="cerita" class="reveal py-16 sm:py-20 px-5 sm:px-8 bg-alabaster border-b border-line">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-6">
+        <h2 class="font-serif text-4xl sm:text-[42px] text-ink font-normal leading-tight mb-4" data-i18n="storyTitle">Singgah tenang di jantung Semarang</h2>
+        <p class="text-[15px] text-muted leading-relaxed mb-4" data-i18n="storyBody">
+          Akbar Tower dirancang sebagai rumah singgah bagi pelancong bisnis maupun keluarga yang menyukai ketenangan. Setiap sudut menghadirkan hangatnya kayu jati, detail motif batik Semarangan pada tenun kamar, serta aroma seduhan kopi Jawa Tengah di pagi hari.
+        </p>
+        <p class="text-[14px] text-ink/85 mb-3" data-i18n="storyHighlight">
+          Kopi sangrai lokal · Tenun batik pesisir · Hidangan khas Semarang
+        </p>
+        <p class="text-[12px] text-muted" data-i18n="ecoNote">
+          Komitmen ramah lingkungan: pengurangan botol plastik sekali pakai & dukungan langsung kepada petani kopi Jawa Tengah.
+        </p>
+      </div>
+      <div class="lg:col-span-6 grid grid-cols-2 gap-3.5">
+        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=700&q=80" width="700" height="525" decoding="async" onerror="this.src='https://placehold.co/700x525/EFECE6/1F1D1B?text=Kopi+Lokal'" alt="Kopi sangrai lokal pagi hari di lounge Akbar Tower Semarang" loading="lazy" class="w-full aspect-[4/3] object-cover">
+        <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=700&q=80" width="700" height="525" decoding="async" onerror="this.src='https://placehold.co/700x525/EFECE6/1F1D1B?text=Lobi+Hangat'" alt="Suasana lobi hangat bernuansa kayu jati Akbar Tower Semarang" loading="lazy" class="w-full aspect-[4/3] object-cover">
+      </div>
+    </div>
+  </section>
+
+  <!-- KAMAR & SUITE -->
+  <section id="kamar" class="reveal py-16 sm:py-20 px-5 sm:px-8 bg-alabaster">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 border-b border-line pb-4">
+        <div>
+          <h2 class="font-serif text-4xl sm:text-[42px] text-ink font-normal" data-i18n="roomsTitle">Kamar dan suite</h2>
+          <p class="text-[13px] text-muted mt-1" data-i18n="roomsSub">Klik "Lihat isi kamar" untuk merasakan suasana & detail fasilitas lengkap sebelum memesan.</p>
+        </div>
+
+        <div id="category-filters" class="flex items-center gap-6 text-[13px] text-muted overflow-x-auto pb-1">
+          <button type="button" data-cat="all" class="filter-tab active whitespace-nowrap" data-i18n="catAll">Semua</button>
+          <button type="button" data-cat="suite" class="filter-tab whitespace-nowrap" data-i18n="catSuite">Suite</button>
+          <button type="button" data-cat="executive" class="filter-tab whitespace-nowrap" data-i18n="catExec">Executive</button>
+          <button type="button" data-cat="deluxe" class="filter-tab whitespace-nowrap" data-i18n="catDeluxe">Deluxe</button>
+          <button type="button" data-cat="accessible" class="filter-tab whitespace-nowrap" data-i18n="catAccessible">Ramah difabel</button>
+        </div>
+      </div>
+
+      <div id="rooms-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10"></div>
+
+      <!-- Catatan Long Stay / Corporate -->
+      <div class="mt-8 bg-surface p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3 text-[13px]">
+        <span class="text-ink" data-i18n="longStayLine">Menginap mingguan/bulanan atau perjalanan dinas (e-Faktur & Corporate Rate)?</span>
+        <a href="https://wa.me/6287752752127?text=Halo%20Sales%20Akbar%20Tower%20(Demo)%2C%20mohon%20info%20tarif%20Corporate%20%2F%20Long%20Stay." target="_blank" rel="noopener" class="text-ink underline underline-offset-4 font-medium" data-i18n="longStayCta">Hubungi tim Corporate ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MINI-GALERI 6 FOTO + LIGHTBOX -->
+  <section id="galeri" class="reveal py-14 sm:py-16 px-5 sm:px-8 bg-surface border-t border-line">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-wrap items-baseline justify-between gap-2 mb-6">
+        <h2 class="font-serif text-3xl sm:text-4xl text-ink font-normal" data-i18n="galTitle">Suasana ruang</h2>
+        <span class="text-[12px] text-muted" data-i18n="galNote">Klik foto untuk memperbesar · Ilustrasi (Unsplash)</span>
+      </div>
+      <div id="mini-gallery" class="grid grid-cols-2 md:grid-cols-3 gap-3.5"></div>
+    </div>
+  </section>
+
+  <!-- FASILITAS (INTERAKTIF KLIK DETAIL), DINING & ROOM SERVICE -->
+  <section id="pengalaman" class="reveal py-16 sm:py-20 px-5 sm:px-8 bg-alabaster border-t border-line">
+    <div class="max-w-6xl mx-auto space-y-14">
+
+      <div>
+        <div class="flex flex-wrap items-baseline justify-between gap-2 mb-6">
+          <h2 class="font-serif text-4xl sm:text-[42px] text-ink font-normal" data-i18n="facTitle">Fasilitas hotel</h2>
+          <span class="text-[12px] text-muted" data-i18n="facClickHint">Klik setiap fasilitas untuk melihat foto, jam, & detail suasana →</span>
+        </div>
+        <div id="facilities-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 text-[13px]"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start pt-6 border-t border-line">
+        <div class="lg:col-span-6">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80" width="1000" height="625" decoding="async" onerror="this.src='https://placehold.co/1000x625/EFECE6/1F1D1B?text=Karsa+Kitchen'" alt="Restoran Karsa Kitchen dengan sajian pesisir Semarang" loading="lazy" class="w-full aspect-[16/10] object-cover mb-5">
+          <h3 class="font-serif text-3xl text-ink font-normal mb-2" data-i18n="diningTitle">Karsa Kitchen & seduhan sore</h3>
+          <p class="text-[14px] text-muted leading-relaxed" data-i18n="diningDesc">
+            Menyajikan hidangan pesisir Semarang dan menu Nusantara. Sarapan 06.00 – 10.30 WIB, makan siang 12.00 – 15.00 WIB, makan malam 18.00 – 22.30 WIB.
+          </p>
+        </div>
+
+        <div class="lg:col-span-6 bg-surface p-6 sm:p-7">
+          <h3 class="font-serif text-2xl sm:text-3xl text-ink font-normal mb-1" data-i18n="rsTitle">Menu room service (24 jam)</h3>
+          <p class="text-[12px] text-muted mb-5" data-i18n="rsNote">Klik menu untuk melihat foto & cerita sajian (contoh demo).</p>
+          <div id="room-service-list" class="divide-y divide-line text-[14px]"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ACARA: MICE, PERNIKAHAN & ACARA KELUARGA -->
+  <section id="acara" class="reveal py-16 sm:py-20 px-5 sm:px-8 bg-surface border-t border-line">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-10">
+        <div class="lg:col-span-5">
+          <h2 class="font-serif text-4xl sm:text-[42px] text-ink font-normal mb-3" data-i18n="eventsTitle">Ruang acara & pernikahan</h2>
+          <p class="text-[14px] text-muted leading-relaxed mb-5" data-i18n="eventsDesc">
+            Dari rapat direksi hingga lamaran, akad, dan perayaan keluarga intim. Kapasitas fleksibel hingga 250 tamu dengan tata suara dan proyektor siap pakai.
+          </p>
+          <div class="divide-y divide-line text-[13px] border-t border-b border-line">
+            <div class="flex justify-between py-2.5"><span>Merbabu Ballroom (320 m², maks. 250 pax)</span><strong>Rp 350.000/pax</strong></div>
+            <div class="flex justify-between py-2.5"><span>Pandanaran Room (75 m², maks. 45 pax)</span><strong>Rp 320.000/pax</strong></div>
+            <div class="flex justify-between py-2.5"><span>Paket Intimate Wedding & Lamaran (50 pax)</span><strong>Mulai Rp 18 jt</strong></div>
+            <div class="flex justify-between py-2.5"><span>Acara Keluarga & Syukuran (30 pax)</span><strong>Mulai Rp 8,5 jt</strong></div>
+          </div>
+          <p class="text-[12px] text-muted mt-2" data-i18n="eventsSampleNote">Harga di atas adalah angka contoh untuk keperluan demo.</p>
+        </div>
+
+        <div class="lg:col-span-7 bg-alabaster p-6 sm:p-7">
+          <h3 class="font-serif text-2xl sm:text-3xl text-ink font-normal mb-1" data-i18n="miceFormTitle">Tanyakan ketersediaan via WhatsApp</h3>
+          <p class="text-[13px] text-muted mb-5" data-i18n="miceFormSub">Isi singkat data acara Anda untuk langsung mengirim pesan ke tim acara (simulasi).</p>
+          <form id="mice-form" class="space-y-3.5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <input type="text" id="m-name" required placeholder="Nama Anda / Perusahaan" data-i18n-ph="phMiceName" class="w-full bg-surface border border-line px-3.5 py-2.5 text-sm focus:outline-none focus:border-ink">
+              <input type="text" id="m-contact" required placeholder="No. WhatsApp / Email" data-i18n-ph="phContact" class="w-full bg-surface border border-line px-3.5 py-2.5 text-sm focus:outline-none focus:border-ink">
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+              <select id="m-type" class="w-full bg-surface border border-line px-3.5 py-2.5 text-sm focus:outline-none focus:border-ink"></select>
+              <input type="date" id="m-date" class="w-full bg-surface border border-line px-3.5 py-2.5 text-sm focus:outline-none focus:border-ink">
+              <input type="number" id="m-pax" min="10" max="250" value="40" required aria-label="Perkiraan tamu" class="w-full bg-surface border border-line px-3.5 py-2.5 text-sm focus:outline-none focus:border-ink">
+            </div>
+            <label class="flex items-start gap-2 text-[12px] text-muted cursor-pointer">
+              <input type="checkbox" id="m-privacy" required class="mt-0.5">
+              <span data-i18n="privacyConsent">Saya menyetujui penggunaan data untuk simulasi pertanyaan ini (kebijakan privasi contoh sesuai UU PDP).</span>
+            </label>
+            <button type="submit" class="btn-book px-6 py-3 text-[13px] font-medium" data-i18n="miceSubmit">Kirim pertanyaan ke WhatsApp</button>
+          </form>
+          <div id="mice-result" class="hidden mt-4 p-3.5 bg-surface border border-line text-[13px] text-ink"></div>
+        </div>
+      </div>
+
+      <!-- Contoh Ulasan Tamu -->
+      <div class="pt-10 border-t border-line">
+        <div class="flex flex-wrap items-baseline justify-between gap-2 mb-6">
+          <h3 class="font-serif text-3xl text-ink font-normal" data-i18n="revTitle">Ulasan tamu</h3>
+          <span class="text-[12px] text-muted" data-i18n="revSampleBadge">Contoh ulasan untuk tampilan demo</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <blockquote class="bg-alabaster p-5">
+            <p class="font-serif text-lg italic text-ink leading-relaxed">“Suasananya tenang dan rapi. Kopi pagi dan menu pesisir di restoran membuat perjalanan dinas terasa nyaman.”</p>
+            <footer class="mt-4 pt-3 border-t border-line text-[12px] text-muted">Contoh · Raka, Jakarta</footer>
+          </blockquote>
+          <blockquote class="bg-alabaster p-5">
+            <p class="font-serif text-lg italic text-ink leading-relaxed">“Kamar keluarga cukup lega dan akses ke kolam renang aman untuk anak-anak.”</p>
+            <footer class="mt-4 pt-3 border-t border-line text-[12px] text-muted">Contoh · Dina, Surabaya</footer>
+          </blockquote>
+          <blockquote class="bg-alabaster p-5">
+            <p class="font-serif text-lg italic text-ink leading-relaxed">“Lokasi dekat Simpang Lima dan layanan valet sangat membantu saat kami membawa orang tua.”</p>
+            <footer class="mt-4 pt-3 border-t border-line text-[12px] text-muted">Contoh · Hendra, Yogyakarta</footer>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOKASI (Google Maps Facade Pattern) & FAQ LENGKAP -->
+  <section id="lokasi" class="reveal py-16 sm:py-20 px-5 sm:px-8 bg-alabaster border-t border-line">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-5">
+        <h2 class="font-serif text-4xl sm:text-[42px] text-ink font-normal mb-2" data-i18n="locTitle">Lokasi di Semarang</h2>
+        <p class="text-[14px] text-muted mb-5">Jl. Pandanaran No. 88 (Contoh), Semarang Selatan, Jawa Tengah 50249.</p>
+        <div class="divide-y divide-line border-t border-b border-line text-[14px] mb-5">
+          <div class="flex justify-between py-2.5"><span>Simpang Lima</span><span class="text-muted text-[13px]">5 menit</span></div>
+          <div class="flex justify-between py-2.5"><span>Stasiun Semarang Tawang</span><span class="text-muted text-[13px]">10 menit</span></div>
+          <div class="flex justify-between py-2.5"><span>Bandara Ahmad Yani</span><span class="text-muted text-[13px]">20 menit</span></div>
+        </div>
+        <a href="https://wa.me/6287752752127?text=Halo%20Akbar%20Tower%20Semarang%20(Demo)%2C%20saya%20ingin%20bertanya%20seputar%20kamar." target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-[13px] border border-ink text-ink px-4 py-2.5 hover:bg-surface transition-colors">
+          <span data-i18n="quickWaBtn">Tanya cepat via WhatsApp</span> ↗
+        </a>
+
+        <div class="mt-9">
+          <h3 class="font-serif text-2xl text-ink font-normal mb-3" data-i18n="faqTitle">Informasi penting</h3>
+          <div class="border-t border-line text-[14px]">
+            <div class="border-b border-line">
+              <button type="button" class="acc-btn w-full py-3.5 flex items-center justify-between text-left font-medium gap-3" aria-expanded="false">
+                <span data-i18n="faq1Q">Check-in, check-out & late checkout</span>
+                <span class="acc-icon text-lg text-muted">+</span>
+              </button>
+              <div class="accordion-content">
+                <p class="pb-3.5 text-[13px] text-muted leading-relaxed" data-i18n="faq1A">Check-in mulai 14.00 WIB dan check-out pukul 12.00 WIB. Pemesanan langsung mendapat gratis late checkout hingga 14.00 WIB (2 jam) sesuai ketersediaan. Untuk perpanjangan hingga pukul 16.00 WIB dikenakan biaya tambahan Rp 200.000.</p>
+              </div>
+            </div>
+            <div class="border-b border-line">
+              <button type="button" class="acc-btn w-full py-3.5 flex items-center justify-between text-left font-medium gap-3" aria-expanded="false">
+                <span data-i18n="faq2Q">Deposit keamanan & pembatalan</span>
+                <span class="acc-icon text-lg text-muted">+</span>
+              </button>
+              <div class="accordion-content">
+                <p class="pb-3.5 text-[13px] text-muted leading-relaxed" data-i18n="faq2A">Deposit sebesar Rp 300.000 per malam (maksimal Rp 1.500.000 untuk menginap panjang) diminta saat check-in dan dikembalikan penuh saat check-out. Rate Flexible gratis dibatalkan hingga H-1 pukul 14.00 WIB.</p>
+              </div>
+            </div>
+            <div class="border-b border-line">
+              <button type="button" class="acc-btn w-full py-3.5 flex items-center justify-between text-left font-medium gap-3" aria-expanded="false">
+                <span data-i18n="faq3Q">Parkir, valet & mobil listrik</span>
+                <span class="acc-icon text-lg text-muted">+</span>
+              </button>
+              <div class="accordion-content">
+                <p class="pb-3.5 text-[13px] text-muted leading-relaxed" data-i18n="faq3A">Parkir basement (tinggi maks. 2,1 meter) dan layanan valet gratis bagi tamu menginap, dilengkapi stasiun pengisian daya kendaraan listrik.</p>
+              </div>
+            </div>
+            <div class="border-b border-line">
+              <button type="button" class="acc-btn w-full py-3.5 flex items-center justify-between text-left font-medium gap-3" aria-expanded="false">
+                <span data-i18n="faq4Q">Anak, hewan peliharaan & merokok</span>
+                <span class="acc-icon text-lg text-muted">+</span>
+              </button>
+              <div class="accordion-content">
+                <p class="pb-3.5 text-[13px] text-muted leading-relaxed" data-i18n="faq4A">Anak di bawah 6 tahun gratis berbagi tempat tidur (sarapan anak Rp 75.000). Hewan peliharaan tidak diperbolehkan. Seluruh kamar bebas rokok.</p>
+              </div>
+            </div>
+            <div class="border-b border-line">
+              <button type="button" class="acc-btn w-full py-3.5 flex items-center justify-between text-left font-medium gap-3" aria-expanded="false">
+                <span data-i18n="faq5Q">Antar-jemput bandara & stasiun</span>
+                <span class="acc-icon text-lg text-muted">+</span>
+              </button>
+              <div class="accordion-content">
+                <p class="pb-3.5 text-[13px] text-muted leading-relaxed" data-i18n="faq5A">Layanan jemput Bandara Ahmad Yani atau Stasiun Tawang dapat dipilih saat reservasi dengan biaya Rp 350.000 sekali jalan (contoh).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Google Maps Facade -->
+      <div class="lg:col-span-7">
+        <div id="map-facade" class="w-full aspect-[16/10] bg-surface border border-line flex flex-col items-center justify-center p-6 text-center gap-3">
+          <svg class="w-8 h-8 text-muted" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+          </svg>
+          <p class="font-serif text-2xl text-ink">Jl. Pandanaran No. 88 (Contoh)</p>
+          <p class="text-[13px] text-muted max-w-sm" data-i18n="mapFacadeDesc">Peta dimuat saat Anda menekan tombol di bawah agar halaman lebih ringan.</p>
+          <button type="button" onclick="loadInteractiveMap()" class="border border-ink text-ink px-5 py-2.5 text-[13px] hover:bg-alabaster transition-colors" data-i18n="mapLoadBtn">Tampilkan peta interaktif</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER dengan PIC terpisah & ikon sosial -->
+  <footer class="bg-ink text-alabaster px-5 sm:px-8 pt-10 pb-8 text-[13px]">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-alabaster/15">
+      <div>
+        <p class="font-serif text-2xl tracking-[0.06em] mb-1.5">Akbar Tower</p>
+        <p class="text-alabaster/75 mb-4" data-i18n="footerDemoDesc">Website demo konsep perhotelan. Seluruh angka, alamat, ulasan, dan kebijakan merupakan data contoh.</p>
+        <div class="flex items-center gap-4 text-alabaster/80">
+          <a href="#" aria-label="Instagram" class="hover:text-alabaster transition-colors">Instagram</a>
+          <a href="#" aria-label="TikTok" class="hover:text-alabaster transition-colors">TikTok</a>
+        </div>
+      </div>
+      <div class="text-alabaster/80 space-y-1.5">
+        <p class="text-alabaster font-medium mb-1" data-i18n="footerPicTitle">Kontak (24 Jam Fallback)</p>
+        <p>Resepsionis: <a href="tel:+622485001234" class="underline hover:text-alabaster">(024) 8500-1234</a></p>
+        <p>Reservasi WA: <a href="https://wa.me/6287752752127" target="_blank" rel="noopener" class="underline hover:text-alabaster">0877-5275-2127</a></p>
+        <p>Sales & MICE: <a href="mailto:sales@akbartower.com" class="underline hover:text-alabaster">sales@akbartower.com</a></p>
+      </div>
+      <div class="text-alabaster/80 space-y-1.5">
+        <p class="text-alabaster font-medium mb-1" data-i18n="footerLegalTitle">Dokumen</p>
+        <p><button type="button" onclick="openLegalModal('privacy')" class="underline hover:text-alabaster text-left" data-i18n="legalPrivacy">Kebijakan privasi (contoh)</button></p>
+        <p><button type="button" onclick="openLegalModal('terms')" class="underline hover:text-alabaster text-left" data-i18n="legalTerms">Syarat & ketentuan (contoh)</button></p>
+        <p><button type="button" onclick="openLegalModal('refund')" class="underline hover:text-alabaster text-left" data-i18n="legalRefund">Kebijakan pengembalian dana (contoh)</button></p>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto pt-5 text-[12px] text-alabaster/60 flex flex-wrap justify-between gap-2">
+      <span>© <span id="copyright-year">2027</span> Akbar Tower Semarang (Demo v8)</span>
+      <span data-i18n="footerNote">Data contoh — Siap diganti data resmi hotel</span>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div id="mobile-sticky-bar" class="md:hidden fixed bottom-0 left-0 right-0 z-30 bg-alabaster/95 border-t border-line px-4 py-3 flex items-center justify-between gap-4">
+    <div>
+      <p id="sticky-sub" class="text-[11px] text-muted">Mulai dari (contoh nett)</p>
+      <p id="sticky-price" class="font-serif text-xl text-ink leading-none">Rp 750.000</p>
+    </div>
+    <button type="button" onclick="openBookingModal()" class="btn-book px-5 py-2.5 text-[13px] font-medium" data-i18n="navBook">Pesan</button>
+  </div>
+
+  <!-- MODAL: LIGHTBOX GALERI -->
+  <div id="lightbox-modal" class="modal-backdrop fixed inset-0 z-50 bg-ink/90 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Pratinjau foto">
+    <div class="relative max-w-4xl w-full">
+      <button type="button" id="lb-close-btn" onclick="closeLightbox()" aria-label="Tutup foto" class="absolute -top-12 right-0 w-10 h-10 bg-alabaster text-ink hover:bg-surface">✕</button>
+      <img id="lb-img" src="" alt="" class="w-full max-h-[80vh] object-contain bg-ink">
+      <p id="lb-caption" class="text-center text-alabaster/90 text-[13px] mt-3"></p>
+    </div>
+  </div>
+
+  <!-- MODAL: DETAIL KAMAR (TUR VIRTUAL MINI + PROGRESSIVE DISCLOSURE) -->
+  <div id="detail-modal" class="modal-backdrop fixed inset-0 z-50 bg-ink/75 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="d-title">
+    <div class="modal-panel bg-alabaster w-full max-w-2xl max-h-[92vh] overflow-y-auto">
+      <div class="relative aspect-[16/10] bg-surface">
+        <img id="d-img" src="" alt="" class="w-full h-full object-cover slider-img">
+        <button type="button" onclick="stepDetailGallery(-1)" aria-label="Foto kamar sebelumnya" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 bg-alabaster/90 text-ink hover:bg-ink hover:text-alabaster text-lg">‹</button>
+        <button type="button" onclick="stepDetailGallery(1)" aria-label="Foto kamar berikutnya" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 bg-alabaster/90 text-ink hover:bg-ink hover:text-alabaster text-lg">›</button>
+        <span id="d-img-counter" class="absolute bottom-3 left-3 bg-ink/80 text-alabaster text-[11px] px-2.5 py-0.5">1 / 2</span>
+        <button type="button" id="d-close-btn" onclick="closeDetailModal()" aria-label="Tutup detail kamar" class="absolute top-3 right-3 w-10 h-10 bg-alabaster border border-line text-ink hover:bg-ink hover:text-alabaster">✕</button>
+      </div>
+      <!-- Mini thumbnails -->
+      <div id="d-thumbs" class="flex gap-2 p-3 bg-surface border-b border-line overflow-x-auto"></div>
+
+      <div class="p-6 sm:p-7 space-y-5">
+        <div>
+          <h3 id="d-title" class="font-serif text-3xl text-ink font-normal leading-tight"></h3>
+          <p id="d-meta" class="text-[13px] text-muted mt-1"></p>
+        </div>
+
+        <!-- Kalimat Suasana -->
+        <div class="bg-surface/70 border-l-2 border-terracotta px-4 py-3">
+          <p id="d-atmosphere" class="text-[14px] text-ink/90 leading-relaxed italic font-serif text-[17px]"></p>
+        </div>
+
+        <!-- Toggle Paket (Psychological Ownership) -->
+        <div>
+          <p class="text-[12px] text-muted mb-2" data-i18n="detailPackageLabel">Simulasi paket menginap:</p>
+          <div class="grid grid-cols-2 gap-2" id="d-rate-toggle">
+            <button type="button" data-drate="room-only" onclick="setDetailRate('room-only')" class="rate-card active text-left p-2.5 text-[12px]">
+              <strong class="block text-ink" data-i18n="rateRoomOnlyTitle">Room Only</strong>
+              <span class="text-muted" data-i18n="rateRoomOnlySub">Flexible · Gratis batal H-1</span>
+            </button>
+            <button type="button" data-drate="breakfast" onclick="setDetailRate('breakfast')" class="rate-card text-left p-2.5 text-[12px]">
+              <strong class="block text-ink" data-i18n="rateBfTitle">With Breakfast</strong>
+              <span class="text-muted" data-i18n="rateBfSub">+Rp 150rb/mlm/kmr</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Daftar Isi Ruangan Dikelompokkan -->
+        <div id="d-grouped-specs" class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-line text-[12px]"></div>
+
+        <!-- Info Transparan -->
+        <div class="pt-4 border-t border-line text-[12px] text-muted flex flex-wrap gap-x-5 gap-y-1.5" id="d-policies"></div>
+
+        <!-- Footer CTA -->
+        <div class="pt-5 border-t border-line flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <p id="d-price" class="font-serif text-2xl text-ink leading-none"></p>
+            <p id="d-price-fx" class="text-[11px] text-muted mt-1"></p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <a id="d-wa-btn" href="#" target="_blank" rel="noopener" class="border border-ink text-ink px-4 py-2.5 text-[13px] hover:bg-surface transition-colors text-center" data-i18n="detailWaBtn">Tanya via WhatsApp</a>
+            <button type="button" id="d-book-btn" class="btn-book px-5 py-2.5 text-[13px] font-medium" data-i18n="selectRoomBtn">Pilih kamar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: DETAIL FASILITAS & MENU ROOM SERVICE -->
+  <div id="info-modal" class="modal-backdrop fixed inset-0 z-50 bg-ink/75 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="i-title">
+    <div class="modal-panel bg-alabaster w-full max-w-lg max-h-[90vh] overflow-y-auto">
+      <div class="relative aspect-[16/10] bg-surface">
+        <img id="i-img" src="" alt="" class="w-full h-full object-cover">
+        <button type="button" id="i-close-btn" onclick="closeInfoModal()" aria-label="Tutup detail" class="absolute top-3 right-3 w-10 h-10 bg-alabaster border border-line text-ink hover:bg-ink hover:text-alabaster">✕</button>
+      </div>
+      <div class="p-6 sm:p-7 space-y-4">
+        <div>
+          <p id="i-tag" class="text-[11px] uppercase tracking-[0.12em] text-terracotta font-medium mb-1"></p>
+          <h3 id="i-title" class="font-serif text-3xl text-ink font-normal leading-tight"></h3>
+          <p id="i-sub" class="text-[13px] text-muted mt-1"></p>
+        </div>
+        <p id="i-story" class="text-[14px] text-ink/90 leading-relaxed border-l-2 border-terracotta pl-4 italic font-serif text-[17px]"></p>
+        <div id="i-details" class="text-[13px] text-muted space-y-1.5 pt-3 border-t border-line"></div>
+        <div class="pt-4 border-t border-line flex items-center justify-between gap-3">
+          <button type="button" onclick="closeInfoModal()" class="text-[13px] text-muted underline underline-offset-4 hover:text-ink" data-i18n="closeBtn">Tutup</button>
+          <a id="i-wa-btn" href="#" target="_blank" rel="noopener" class="btn-book px-5 py-2.5 text-[13px] font-medium" data-i18n="askWaShort">Tanya via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: LEGAL -->
+  <div id="legal-modal" class="modal-backdrop fixed inset-0 z-50 bg-ink/75 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="legal-title">
+    <div class="modal-panel bg-alabaster w-full max-w-lg max-h-[85vh] overflow-y-auto p-6 sm:p-7">
+      <div class="flex items-start justify-between border-b border-line pb-3 mb-4">
+        <h3 id="legal-title" class="font-serif text-3xl text-ink font-normal"></h3>
+        <button type="button" id="legal-close-btn" onclick="closeLegalModal()" aria-label="Tutup" class="w-9 h-9 border border-line text-ink hover:bg-ink hover:text-alabaster">✕</button>
+      </div>
+      <div id="legal-body" class="text-[14px] text-muted leading-relaxed space-y-3"></div>
+    </div>
+  </div>
+
+  <!-- MODAL: BOOKING -->
+  <div id="booking-modal" class="modal-backdrop fixed inset-0 z-50 bg-ink/75 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="mod-heading">
+    <div class="modal-panel bg-alabaster w-full max-w-xl max-h-[92vh] overflow-y-auto p-6 sm:p-7">
+
+      <div id="booking-form-view">
+        <div class="flex items-start justify-between border-b border-line pb-4 mb-5">
+          <div>
+            <h3 id="mod-heading" class="font-serif text-3xl text-ink font-normal leading-none" data-i18n="bModalTitle">Reservasi kamar</h3>
+            <p class="text-[12px] text-muted mt-1.5" data-i18n="bModalSub">Simulasi pemesanan. Status awal: Menunggu konfirmasi.</p>
+          </div>
+          <button type="button" onclick="closeBookingModal()" aria-label="Tutup reservasi" class="w-10 h-10 border border-line text-ink hover:bg-ink hover:text-alabaster shrink-0">✕</button>
+        </div>
+
+        <form id="booking-form" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label for="b-name" class="block text-[12px] text-muted mb-1" data-i18n="bGuestName">Nama tamu</label>
+              <input type="text" id="b-name" required placeholder="Nama lengkap" class="w-full bg-surface border border-line px-3 py-2 text-sm focus:outline-none focus:border-ink">
+            </div>
+            <div>
+              <label for="b-contact" class="block text-[12px] text-muted mb-1" data-i18n="bGuestContact">WhatsApp / email tamu</label>
+              <input type="text" id="b-contact" required placeholder="0812xxxx" class="w-full bg-surface border border-line px-3 py-2 text-sm focus:outline-none focus:border-ink">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div>
+              <label for="b-guests" class="block text-[12px] text-muted mb-1" data-i18n="labelGuests">Jumlah tamu</label>
+              <select id="b-guests" class="w-full bg-surface border border-line px-3 py-2 text-sm focus:outline-none focus:border-ink">
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+              </select>
+            </div>
+            <div>
+              <label for="b-qty" class="block text-[12px] text-muted mb-1" data-i18n="bRoomQty">Jumlah kamar</label>
+              <select id="b-qty" class="w-full bg-surface border border-line px-3 py-2 text-sm focus:outline-none focus:border-ink">
+                <option value="1" selected>1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+              </select>
+            </div>
+            <div class="col-span-2">
+              <label for="b-room" class="block text-[12px] text-muted mb-1" data-i18n="bRoomType">Tipe kamar</label>
+              <select id="b-room" class="w-full bg-surface border border-line px-3 py-2 text-sm focus:outline-none focus:border-ink"></select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="b-checkin" class="block text-[12px] text-muted mb-1" data-i18n="labelCheckin">Check-in</label>
+              <input type="date" id="b-checkin" class="w-full bg-surface border border-line px-3 py-2 text-sm focus:outline-none focus:border-ink">
+            </div>
+            <div>
+              <label for="b-checkout" class="block text-[12px] text-muted mb-1" data-i18n="labelCheckout">Check-out</label>
+              <input type="date" id="b-checkout" class="w-full bg-surface border border-line px-3 py-2 text-sm focus:outline-none focus:border-ink">
+            </div>
+          </div>
+
+          <p id="b-date-error" class="hidden text-[13px] font-medium text-red-700 bg-red-50 border border-red-200 px-3 py-2" role="alert"></p>
+
+          <!-- Visual Rate Plan Cards -->
+          <div>
+            <p class="block text-[12px] text-muted mb-1.5" data-i18n="bRatePlan">Rate plan</p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2" id="rate-cards">
+              <button type="button" data-rate="room-only" class="rate-card active text-left p-2.5 text-[12px]">
+                <strong class="block text-ink" data-i18n="rateRoomOnlyTitle">Room Only</strong>
+                <span class="text-muted" data-i18n="rateRoomOnlySub">Flexible · Gratis batal H-1</span>
+              </button>
+              <button type="button" data-rate="breakfast" class="rate-card text-left p-2.5 text-[12px]">
+                <strong class="block text-ink" data-i18n="rateBfTitle">With Breakfast</strong>
+                <span class="text-muted" data-i18n="rateBfSub">+Rp 150rb/mlm/kmr</span>
+              </button>
+              <button type="button" data-rate="non-ref" class="rate-card text-left p-2.5 text-[12px]">
+                <strong class="block text-ink" data-i18n="rateNonRefTitle">Non-Refundable</strong>
+                <span class="text-terracotta font-medium" data-i18n="rateNonRefSub">Hemat 10% kamar</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Promo Code with Feedback -->
+          <div>
+            <label for="b-promo" class="block text-[12px] text-muted mb-1" data-i18n="bPromo">Kode promo (khusus kamar)</label>
+            <input type="text" id="b-promo" placeholder="SEMARANG10" class="w-full bg-surface border border-line px-3 py-2 text-sm uppercase focus:outline-none focus:border-ink">
+            <p id="promo-feedback" class="text-[11px] mt-1 min-h-[16px]" aria-live="polite"></p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div>
+              <label for="b-arrival" class="block text-[12px] text-muted mb-1" data-i18n="bArrival">Perkiraan jam datang</label>
+              <input type="text" id="b-arrival" placeholder="15.00 WIB" class="w-full bg-surface border border-line px-3 py-2 text-sm focus:outline-none focus:border-ink">
+            </div>
+            <div>
+              <label for="b-pillow" class="block text-[12px] text-muted mb-1" data-i18n="bPillow">Preferensi bantal</label>
+              <select id="b-pillow" class="w-full bg-surface border border-line px-3 py-2 text-sm focus:outline-none focus:border-ink"></select>
+            </div>
+            <div>
+              <label for="b-occasion" class="block text-[12px] text-muted mb-1" data-i18n="bOccasion">Momen / perayaan</label>
+              <select id="b-occasion" class="w-full bg-surface border border-line px-3 py-2 text-sm focus:outline-none focus:border-ink"></select>
+            </div>
+          </div>
+
+          <div class="bg-surface p-3.5 space-y-2 text-[13px]">
+            <p class="text-[12px] text-muted mb-1" data-i18n="bAddonsTitle">Tambahan opsional (tidak terkena diskon promo)</p>
+            <label class="flex items-center justify-between gap-2 cursor-pointer">
+              <span><input type="checkbox" class="addon-cb mr-2" value="350000" data-addon-key="airport"> <span data-i18n="addonAirport">Airport / Station transfer</span></span>
+              <span class="text-muted">Rp 350.000</span>
+            </label>
+            <label class="flex items-center justify-between gap-2 cursor-pointer">
+              <span><input type="checkbox" class="addon-cb mr-2" value="500000" data-addon-key="spa"> <span data-i18n="addonSpa">Spa package</span></span>
+              <span class="text-muted">Rp 500.000</span>
+            </label>
+            <label class="flex items-center justify-between gap-2 cursor-pointer">
+              <span><input type="checkbox" class="addon-cb mr-2" value="200000" data-addon-key="late"> <span data-i18n="addonLate">Perpanjangan late checkout s.d. 16.00</span></span>
+              <span class="text-muted">Rp 200.000</span>
+            </label>
+            <p class="text-[11px] text-muted pt-1 border-t border-line/70" data-i18n="bLateNote">Gratis late checkout 2 jam (12.00 → 14.00 WIB) sudah termasuk untuk pemesanan langsung. Opsi Rp 200.000 adalah perpanjangan tambahan hingga pukul 16.00 WIB.</p>
+          </div>
+
+          <div class="bg-surface p-4 space-y-1.5 text-[13px]" aria-live="polite">
+            <div class="flex justify-between text-muted">
+              <span id="sum-nights-label">0 malam</span>
+              <span id="sum-base">Rp 0</span>
+            </div>
+            <div id="sum-weekend-row" class="hidden justify-between text-muted text-[12px]">
+              <span data-i18n="sumWeekendLabel">Penyesuaian akhir pekan</span>
+              <span id="sum-weekend">Rp 0</span>
+            </div>
+            <div id="sum-bf-row" class="hidden justify-between text-muted">
+              <span>With Breakfast</span>
+              <span id="sum-bf">Rp 0</span>
+            </div>
+            <div id="sum-addon-row" class="hidden justify-between text-muted">
+              <span data-i18n="sumAddonLabel">Tambahan (non-diskon)</span>
+              <span id="sum-addon">Rp 0</span>
+            </div>
+            <div id="sum-disc-row" class="hidden justify-between text-terracotta">
+              <span data-i18n="sumDiscLabel">Diskon kamar</span>
+              <span id="sum-disc">- Rp 0</span>
+            </div>
+            <div class="flex justify-between text-muted pt-1.5 border-t border-line/70">
+              <span data-i18n="sumTaxLabel">Termasuk pajak & layanan (21%)</span>
+              <span id="sum-tax">Rp 0</span>
+            </div>
+            <div class="flex justify-between items-baseline text-ink font-medium pt-2 border-t border-line">
+              <span data-i18n="sumTotalLabel">Total nett</span>
+              <div class="text-right">
+                <span id="sum-total" class="font-serif text-2xl block leading-none">Rp 0</span>
+                <span id="sum-total-fx" class="text-[11px] text-muted font-normal"></span>
+              </div>
+            </div>
+            <div class="flex justify-between text-[12px] text-muted pt-1.5 border-t border-line/60">
+              <span data-i18n="sumDepositLabel">Deposit saat check-in (maks. Rp 1,5 jt)</span>
+              <span id="sum-deposit">Rp 300.000</span>
+            </div>
+          </div>
+
+          <div>
+            <p class="text-[12px] text-muted mb-2" data-i18n="bPayLabel">Pilihan pembayaran (simulasi — tidak memotong dana asli):</p>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+              <button type="button" data-pay="QRIS" class="pay-tab active border border-line py-2 text-[12px]">QRIS</button>
+              <button type="button" data-pay="Virtual Account" class="pay-tab border border-line py-2 text-[12px]">Virtual Acc</button>
+              <button type="button" data-pay="Kartu Kredit/Debit" class="pay-tab border border-line py-2 text-[12px]">Kartu</button>
+              <button type="button" data-pay="E-Wallet" class="pay-tab border border-line py-2 text-[12px]">E-Wallet</button>
+            </div>
+          </div>
+
+          <label class="flex items-start gap-2 text-[12px] text-muted cursor-pointer">
+            <input type="checkbox" id="b-privacy" required class="mt-0.5">
+            <span data-i18n="privacyConsent">Saya menyetujui penggunaan data untuk simulasi pemesanan ini (kebijakan privasi contoh sesuai UU PDP).</span>
+          </label>
+
+          <button type="submit" id="b-submit-btn" class="w-full btn-book py-3.5 text-[13px] font-medium" data-i18n="bSubmitBtn">
+            Buat ringkasan pesanan
+          </button>
+          <p class="text-[11px] text-muted text-center" data-i18n="trustCue">Gratis batal H-1 untuk Rate Flexible · Tidak ada biaya kartu tersembunyi</p>
+        </form>
+      </div>
+
+      <!-- Receipt -->
+      <div id="receipt-view" class="hidden">
+        <div class="bg-alabaster p-1 sm:p-3">
+          <div class="flex items-start justify-between border-b border-line pb-4 mb-4">
+            <div>
+              <p class="font-serif text-2xl tracking-[0.06em]">Akbar Tower</p>
+              <p class="text-[12px] text-muted" data-i18n="recSub">Ringkasan pemesanan (simulasi)</p>
+            </div>
+            <span class="bg-ink text-alabaster text-[11px] px-2.5 py-1" data-i18n="recStatus">Menunggu konfirmasi</span>
+          </div>
+          <div class="grid grid-cols-2 gap-3 text-[13px] mb-5 pb-5 border-b border-line">
+            <div><p class="text-muted">Kode</p><p id="rec-code" class="font-medium text-ink"></p></div>
+            <div><p class="text-muted" data-i18n="recNameLabel">Nama & kontak</p><p id="rec-name" class="font-medium text-ink"></p></div>
+            <div><p class="text-muted" data-i18n="recRoomLabel">Kamar & tamu</p><p id="rec-room" class="font-medium text-ink"></p></div>
+            <div><p class="text-muted" data-i18n="recDatesLabel">Jadwal</p><p id="rec-dates" class="font-medium text-ink"></p></div>
+            <div><p class="text-muted" data-i18n="recPayLabel">Pembayaran</p><p id="rec-pay" class="font-medium text-ink"></p></div>
+            <div><p class="text-muted" data-i18n="sumTotalLabel">Total nett</p><p id="rec-total" class="font-serif text-xl text-ink"></p></div>
+          </div>
+          <div class="no-print flex flex-col sm:flex-row gap-3">
+            <button type="button" onclick="window.print()" class="flex-1 border border-ink text-ink py-2.5 text-[13px] hover:bg-surface" data-i18n="recPrint">Cetak / simpan</button>
+            <a id="rec-wa" href="#" target="_blank" rel="noopener" class="flex-1 btn-book py-2.5 text-center text-[13px] font-medium" data-i18n="recWa">Kirim ke WhatsApp</a>
+          </div>
+          <button type="button" onclick="closeBookingModal()" class="no-print w-full mt-3 text-[12px] text-muted py-2 hover:text-ink" data-i18n="closeBtn">Tutup</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Cookie Consent Banner -->
+  <div id="cookie-banner" class="hidden fixed bottom-16 md:bottom-4 left-4 right-4 md:left-auto md:right-4 md:max-w-sm z-40 bg-ink text-alabaster p-4 shadow-lg border border-alabaster/15 text-[12px]">
+    <p class="leading-relaxed mb-3" data-i18n="cookieText">Situs demo ini menyimpan pilihan bahasa di browser Anda.</p>
+    <div class="flex justify-end">
+      <button type="button" onclick="dismissCookie()" class="bg-alabaster text-ink px-4 py-1.5 font-medium" data-i18n="cookieBtn">Mengerti</button>
+    </div>
+  </div>
+
+  <script>
+    const detailModal = document.getElementById('detail-modal');
+    const infoModal = document.getElementById('info-modal');
+    const bookingModal = document.getElementById('booking-modal');
+    const legalModal = document.getElementById('legal-modal');
+    const lightboxModal = document.getElementById('lightbox-modal');
+    let pageReturnFocusEl = null;
+
+    function anyModalOpen() {
+      return detailModal.classList.contains('open') ||
+             infoModal.classList.contains('open') ||
+             bookingModal.classList.contains('open') ||
+             legalModal.classList.contains('open') ||
+             lightboxModal.classList.contains('open');
+    }
+
+    function getLocalDateString(d) {
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    }
+    function parseLocalDate(str) {
+      if (!str) return null;
+      const p = str.split('-').map(Number);
+      return p.length === 3 && !p.some(isNaN) ? new Date(p[0], p[1] - 1, p[2]) : null;
+    }
+    function calculateNights(inStr, outStr) {
+      const a = parseLocalDate(inStr), b = parseLocalDate(outStr);
+      return a && b ? Math.round((b.getTime() - a.getTime()) / 86400000) : 0;
+    }
+    function countWeekendNights(inStr, nights) {
+      const start = parseLocalDate(inStr);
+      if (!start || nights <= 0) return 0;
+      let wk = 0;
+      for (let i = 0; i < nights; i++) {
+        const d = new Date(start.getFullYear(), start.getMonth(), start.getDate() + i);
+        if (d.getDay() === 5 || d.getDay() === 6) wk++;
+      }
+      return wk;
+    }
+    function formatRp(n) { return 'Rp ' + n.toLocaleString('id-ID'); }
+    function formatFxHint(idr) {
+      if (currentLang === 'en') return `≈ USD ${Math.round(idr / 16000)} (est. only; billed in IDR)`;
+      if (currentLang === 'zh') return `≈ CNY ${Math.round(idr / 2200)}（仅供参考，以印尼盾结算）`;
+      return '';
+    }
+
+    let currentLang = 'id';
+    try { currentLang = localStorage.getItem('akbar_lang') || 'id'; } catch (e) {}
+
+    const i18n = {
+      id: {
+        skipToRooms: 'Lewati ke daftar kamar',
+        navStory: 'Cerita', navRooms: 'Kamar', navGallery: 'Galeri', navFacilities: 'Fasilitas & Dining', navEvents: 'Acara', navLocation: 'Lokasi', navBook: 'Pesan',
+        heroMeta: 'Hotel Butik • Semarang Selatan',
+        heroTagline: 'Ruang istirahat hangat di tengah Semarang dengan aroma kopi lokal, sentuhan batik pesisir, dan pelayanan yang tenang.',
+        heroCtaBook: 'Pesan langsung', heroCtaCheck: 'Cek ketersediaan',
+        trustStripLeft: 'Contoh data tampilan: Google 4,6/5 · Sertifikasi Halal & CHSE (ilustrasi)',
+        trustStripRight: 'Demo Website — Bukan hotel operasional asli',
+        labelCheckin: 'Check-in', labelCheckout: 'Check-out', labelGuests: 'Jumlah tamu',
+        shareSearchBtn: 'Salin tautan tanggal', shareCopied: 'Tautan disalin!',
+        errInvalidDates: 'Periksa tanggal: check-in tidak boleh lampau dan check-out harus setelah check-in.',
+        directLine: 'Pesan langsung (Best Rate): Lebih hemat dibanding OTA · Minuman selamat datang · Late checkout gratis 2 jam (sesuai ketersediaan) · Wi-Fi cepat',
+        storyTitle: 'Singgah tenang di jantung Semarang',
+        storyBody: 'Akbar Tower dirancang sebagai rumah singgah bagi pelancong bisnis maupun keluarga yang menyukai ketenangan. Setiap sudut menghadirkan hangatnya kayu jati, detail motif batik Semarangan pada tenun kamar, serta aroma seduhan kopi Jawa Tengah di pagi hari.',
+        storyHighlight: 'Kopi sangrai lokal · Tenun batik pesisir · Hidangan khas Semarang',
+        ecoNote: 'Komitmen ramah lingkungan: pengurangan botol plastik sekali pakai & dukungan langsung kepada petani kopi Jawa Tengah.',
+        roomsTitle: 'Kamar dan suite', roomsSub: 'Klik "Lihat isi kamar" untuk merasakan suasana & detail fasilitas lengkap sebelum memesan.',
+        catAll: 'Semua', catSuite: 'Suite', catExec: 'Executive', catDeluxe: 'Deluxe', catAccessible: 'Ramah difabel',
+        sampleNettNight: 'Contoh nett / malam', detailBtn: 'Lihat isi kamar', selectRoomBtn: 'Pilih kamar',
+        detailPackageLabel: 'Simulasi paket menginap:', detailWaBtn: 'Tanya via WhatsApp', askWaShort: 'Tanya via WhatsApp',
+        specSleep: 'Tidur & Kenyamanan', specBath: 'Kamar Mandi', specWork: 'Kerja & Hiburan',
+        emptyRoomsMsg: 'Tidak ada kamar yang sesuai dengan filter saat ini.', resetFilterBtn: 'Tampilkan semua kamar untuk jumlah tamu ini',
+        longStayLine: 'Menginap mingguan/bulanan atau perjalanan dinas (e-Faktur & Corporate Rate)?', longStayCta: 'Hubungi tim Corporate ↗',
+        galTitle: 'Suasana ruang', galNote: 'Klik foto untuk memperbesar · Ilustrasi (Unsplash)',
+        facTitle: 'Fasilitas hotel', facClickHint: 'Klik setiap fasilitas untuk melihat foto, jam, & detail suasana →',
+        diningTitle: 'Karsa Kitchen & seduhan sore',
+        diningDesc: 'Menyajikan hidangan pesisir Semarang dan menu Nusantara. Sarapan 06.00 – 10.30 WIB, makan siang 12.00 – 15.00 WIB, makan malam 18.00 – 22.30 WIB.',
+        rsTitle: 'Menu room service (24 jam)', rsNote: 'Klik menu untuk melihat foto & cerita sajian (contoh demo).',
+        eventsTitle: 'Ruang acara & pernikahan',
+        eventsDesc: 'Dari rapat direksi hingga lamaran, akad, dan perayaan keluarga intim. Kapasitas fleksibel hingga 250 tamu dengan tata suara dan proyektor siap pakai.',
+        eventsSampleNote: 'Harga di atas adalah angka contoh untuk keperluan demo.',
+        miceFormTitle: 'Tanyakan ketersediaan via WhatsApp',
+        miceFormSub: 'Isi singkat data acara Anda untuk langsung mengirim pesan ke tim acara (simulasi).',
+        phMiceName: 'Nama Anda / Perusahaan', phContact: 'No. WhatsApp / Email',
+        miceSubmit: 'Kirim pertanyaan ke WhatsApp',
+        revTitle: 'Ulasan tamu', revSampleBadge: 'Contoh ulasan untuk tampilan demo',
+        locTitle: 'Lokasi di Semarang', quickWaBtn: 'Tanya cepat via WhatsApp', faqTitle: 'Informasi penting',
+        mapFacadeDesc: 'Peta dimuat saat Anda menekan tombol di bawah agar halaman lebih ringan.', mapLoadBtn: 'Tampilkan peta interaktif',
+        faq1Q: 'Check-in, check-out & late checkout',
+        faq1A: 'Check-in mulai 14.00 WIB dan check-out pukul 12.00 WIB. Pemesanan langsung mendapat gratis late checkout hingga 14.00 WIB (2 jam) sesuai ketersediaan. Untuk perpanjangan hingga pukul 16.00 WIB dikenakan biaya tambahan Rp 200.000.',
+        faq2Q: 'Deposit keamanan & pembatalan',
+        faq2A: 'Deposit sebesar Rp 300.000 per malam (maksimal Rp 1.500.000 untuk menginap panjang) diminta saat check-in dan dikembalikan penuh saat check-out. Rate Flexible gratis dibatalkan hingga H-1 pukul 14.00 WIB.',
+        faq3Q: 'Parkir, valet & mobil listrik',
+        faq3A: 'Parkir basement (tinggi maks. 2,1 meter) dan layanan valet gratis bagi tamu menginap, dilengkapi stasiun pengisian daya kendaraan listrik.',
+        faq4Q: 'Anak, hewan peliharaan & merokok',
+        faq4A: 'Anak di bawah 6 tahun gratis berbagi tempat tidur (sarapan anak Rp 75.000). Hewan peliharaan tidak diperbolehkan. Seluruh kamar bebas rokok.',
+        faq5Q: 'Antar-jemput bandara & stasiun',
+        faq5A: 'Layanan jemput Bandara Ahmad Yani atau Stasiun Tawang dapat dipilih saat reservasi dengan biaya Rp 350.000 sekali jalan (contoh).',
+        footerDemoDesc: 'Website demo konsep perhotelan. Seluruh angka, alamat, ulasan, dan kebijakan merupakan data contoh.',
+        footerPicTitle: 'Kontak (24 Jam Fallback)', footerLegalTitle: 'Dokumen',
+        legalPrivacy: 'Kebijakan privasi (contoh)', legalTerms: 'Syarat & ketentuan (contoh)', legalRefund: 'Kebijakan pengembalian dana (contoh)',
+        footerNote: 'Data contoh — Siap diganti data resmi hotel',
+        bModalTitle: 'Reservasi kamar', bModalSub: 'Simulasi pemesanan. Status awal: Menunggu konfirmasi.',
+        bGuestName: 'Nama tamu', bGuestContact: 'WhatsApp / email tamu', bRoomQty: 'Jumlah kamar', bRoomType: 'Tipe kamar',
+        bRatePlan: 'Rate plan', rateRoomOnlyTitle: 'Room Only', rateRoomOnlySub: 'Flexible · Gratis batal H-1',
+        rateBfTitle: 'With Breakfast', rateBfSub: '+Rp 150rb/mlm/kmr', rateNonRefTitle: 'Non-Refundable', rateNonRefSub: 'Hemat 10% kamar',
+        bPromo: 'Kode promo (khusus kamar)', promoOk: 'Promo SEMARANG10 diterapkan (-10% kamar).', promoBad: 'Kode promo tidak valid.',
+        bArrival: 'Perkiraan jam datang', bPillow: 'Preferensi bantal', bOccasion: 'Momen / perayaan',
+        bAddonsTitle: 'Tambahan opsional (tidak terkena diskon promo)',
+        addonAirport: 'Airport / Station transfer', addonSpa: 'Spa package', addonLate: 'Perpanjangan late checkout s.d. 16.00',
+        bLateNote: 'Gratis late checkout 2 jam (12.00 → 14.00 WIB) sudah termasuk untuk pemesanan langsung. Opsi Rp 200.000 adalah perpanjangan tambahan hingga pukul 16.00 WIB.',
+        sumWeekendLabel: 'Penyesuaian akhir pekan (+Rp 100rb/mlm)',
+        sumAddonLabel: 'Tambahan (non-diskon)', sumDiscLabel: 'Diskon kamar', sumTaxLabel: 'Termasuk pajak & layanan (21%)',
+        sumTotalLabel: 'Total nett', sumDepositLabel: 'Deposit saat check-in (maks. Rp 1,5 jt)',
+        bPayLabel: 'Pilihan pembayaran (simulasi — tidak memotong dana asli):',
+        privacyConsent: 'Saya menyetujui penggunaan data untuk simulasi ini (kebijakan privasi contoh sesuai UU PDP).',
+        bSubmitBtn: 'Buat ringkasan pesanan', trustCue: 'Gratis batal H-1 untuk Rate Flexible · Tidak ada biaya kartu tersembunyi',
+        recSub: 'Ringkasan pemesanan (simulasi)', recStatus: 'Menunggu konfirmasi',
+        recNameLabel: 'Nama & kontak', recRoomLabel: 'Kamar & tamu', recDatesLabel: 'Jadwal', recPayLabel: 'Pembayaran',
+        recPrint: 'Cetak / simpan', recWa: 'Kirim ke WhatsApp', closeBtn: 'Tutup',
+        cookieText: 'Situs demo ini menyimpan pilihan bahasa di browser Anda.', cookieBtn: 'Mengerti',
+        nightUnit: 'Malam', simLabel: '(Simulasi)', stickyDefault: 'Mulai dari (contoh nett)',
+        pillowOpts: ['Standar', 'Lembut (Soft)', 'Padat (Firm)'],
+        occasionOpts: ['Tidak ada', 'Ulang tahun', 'Anniversary', 'Perjalanan dinas'],
+        miceOpts: ['Rapat / MICE', 'Pernikahan / Lamaran', 'Acara Keluarga'],
+        legalDocs: {
+          privacy: ['Kebijakan privasi (contoh)', 'Halaman ini adalah contoh kebijakan privasi untuk demo website. Sebelum digunakan hotel resmi, ganti dengan kebijakan UU PDP No. 27/2022 yang sesuai dengan badan hukum hotel.'],
+          terms: ['Syarat & ketentuan (contoh)', 'Check-in 14.00 WIB, check-out 12.00 WIB. Gratis late checkout 2 jam untuk pesan langsung (sesuai ketersediaan). Perpanjangan hingga 16.00 WIB dikenakan biaya Rp 200.000. Deposit Rp 300.000/malam (maks. Rp 1.500.000) dikembalikan saat check-out.'],
+          refund: ['Kebijakan pengembalian dana (contoh)', 'Rate Flexible gratis batal hingga H-1 pukul 14.00 WIB. Rate Non-Refundable tidak dapat dibatalkan maupun dikembalikan.']
+        }
+      },
+      en: {
+        skipToRooms: 'Skip to rooms',
+        navStory: 'Story', navRooms: 'Rooms', navGallery: 'Gallery', navFacilities: 'Facilities & Dining', navEvents: 'Events', navLocation: 'Location', navBook: 'Book',
+        heroMeta: 'Boutique Hotel • South Semarang',
+        heroTagline: 'A calm retreat in central Semarang featuring local coffee, coastal batik accents, and unhurried hospitality.',
+        heroCtaBook: 'Book direct', heroCtaCheck: 'Check availability',
+        trustStripLeft: 'Sample display data: Google 4.6/5 · Halal & CHSE (illustrative)',
+        trustStripRight: 'Demo Website — Not an operating hotel',
+        labelCheckin: 'Check-in', labelCheckout: 'Check-out', labelGuests: 'Guests',
+        shareSearchBtn: 'Copy date link', shareCopied: 'Link copied!',
+        errInvalidDates: 'Check your dates: check-in cannot be in the past and check-out must be after check-in.',
+        directLine: 'Direct booking (Best Rate): Better value than OTAs · Welcome drink · Complimentary 2-hour late checkout (subject to availability) · Fast Wi-Fi',
+        storyTitle: 'A quiet stay in the heart of Semarang',
+        storyBody: 'Akbar Tower is designed for business travelers and families who appreciate calm spaces. Warm teak wood, subtle coastal batik textiles, and freshly brewed Central Java coffee welcome every morning.',
+        storyHighlight: 'Local roasted coffee · Coastal batik textiles · Semarang regional cuisine',
+        ecoNote: 'Sustainability commitment: reduced single-use plastics & direct sourcing from Central Java coffee farmers.',
+        roomsTitle: 'Rooms and suites', roomsSub: 'Click "Explore room" to preview the atmosphere and full amenities before booking.',
+        catAll: 'All', catSuite: 'Suite', catExec: 'Executive', catDeluxe: 'Deluxe', catAccessible: 'Accessible',
+        sampleNettNight: 'Sample nett / night', detailBtn: 'Explore room', selectRoomBtn: 'Select room',
+        detailPackageLabel: 'Preview stay package:', detailWaBtn: 'Ask via WhatsApp', askWaShort: 'Ask via WhatsApp',
+        specSleep: 'Sleep & Comfort', specBath: 'Bathroom', specWork: 'Work & Entertainment',
+        emptyRoomsMsg: 'No rooms match this filter.', resetFilterBtn: 'Show all rooms for this guest count',
+        longStayLine: 'Weekly/monthly stays or business travel (e-Faktur & Corporate Rate)?', longStayCta: 'Contact Corporate desk ↗',
+        galTitle: 'Spaces & atmosphere', galNote: 'Click photo to enlarge · Illustrative (Unsplash)',
+        facTitle: 'Hotel facilities', facClickHint: 'Click each facility to see photos, hours & details →',
+        diningTitle: 'Karsa Kitchen & evening brew',
+        diningDesc: 'Serving Semarang coastal dishes and Indonesian classics. Breakfast 06:00 – 10:30, lunch 12:00 – 15:00, dinner 18:00 – 22:30.',
+        rsTitle: 'Room service menu (24 hours)', rsNote: 'Click any dish to see its story & photo (sample demo).',
+        eventsTitle: 'Events & weddings',
+        eventsDesc: 'From board meetings to intimate engagements, weddings, and family gatherings for up to 250 guests.',
+        eventsSampleNote: 'Rates above are sample figures for demonstration.',
+        miceFormTitle: 'Inquire via WhatsApp',
+        miceFormSub: 'Share brief event details to send directly to our events team (simulated).',
+        phMiceName: 'Your Name / Company', phContact: 'WhatsApp / Email',
+        miceSubmit: 'Send inquiry via WhatsApp',
+        revTitle: 'Guest reviews', revSampleBadge: 'Sample reviews for demo display',
+        locTitle: 'Location in Semarang', quickWaBtn: 'Quick question via WhatsApp', faqTitle: 'Essential information',
+        mapFacadeDesc: 'The interactive map loads on click to keep the page fast.', mapLoadBtn: 'Load interactive map',
+        faq1Q: 'Check-in, check-out & late checkout',
+        faq1A: 'Check-in from 14:00 and check-out by 12:00. Direct bookings receive complimentary late checkout until 14:00 (2 hours, subject to availability). Extending until 16:00 is Rp 200,000.',
+        faq2Q: 'Security deposit & cancellation',
+        faq2A: 'A refundable deposit of Rp 300,000 per night (capped at Rp 1,500,000 for long stays) is collected at check-in. Flexible rates offer free cancellation until 14:00 the day prior.',
+        faq3Q: 'Parking, valet & EV charging',
+        faq3A: 'Complimentary basement parking (max. height 2.1m) and valet service for staying guests, including EV charging.',
+        faq4Q: 'Children, pets & smoking',
+        faq4A: 'Children under 6 stay free sharing existing beds (kids breakfast Rp 75,000). No pets allowed. All rooms are non-smoking.',
+        faq5Q: 'Airport & station transfer',
+        faq5A: 'Transfers from Ahmad Yani Airport or Tawang Station can be added during booking at Rp 350,000 one-way (sample).',
+        footerDemoDesc: 'Demo hospitality website concept. All figures, addresses, reviews, and policies are sample data.',
+        footerPicTitle: 'Contacts (24h Fallback)', footerLegalTitle: 'Documents',
+        legalPrivacy: 'Privacy policy (sample)', legalTerms: 'Terms & conditions (sample)', legalRefund: 'Refund policy (sample)',
+        footerNote: 'Sample data — Ready for official hotel details',
+        bModalTitle: 'Room reservation', bModalSub: 'Booking simulation. Initial status: Pending confirmation.',
+        bGuestName: 'Guest name', bGuestContact: 'Guest WhatsApp / email', bRoomQty: 'Rooms', bRoomType: 'Room type',
+        bRatePlan: 'Rate plan', rateRoomOnlyTitle: 'Room Only', rateRoomOnlySub: 'Flexible · Free cancel H-1',
+        rateBfTitle: 'With Breakfast', rateBfSub: '+Rp 150k/nt/room', rateNonRefTitle: 'Non-Refundable', rateNonRefSub: 'Save 10% on room',
+        bPromo: 'Promo code (room only)', promoOk: 'SEMARANG10 applied (-10% off room).', promoBad: 'Invalid promo code.',
+        bArrival: 'Estimated arrival', bPillow: 'Pillow preference', bOccasion: 'Occasion',
+        bAddonsTitle: 'Optional add-ons (excluded from promo discount)',
+        addonAirport: 'Airport / Station transfer', addonSpa: 'Spa package', addonLate: 'Late checkout extension until 16:00',
+        bLateNote: 'Complimentary 2-hour late checkout (12:00 → 14:00) is included for direct bookings. The Rp 200,000 option extends checkout until 16:00.',
+        sumWeekendLabel: 'Weekend adjustment (+Rp 100k/nt)',
+        sumAddonLabel: 'Add-ons (non-discounted)', sumDiscLabel: 'Room discount', sumTaxLabel: 'Includes tax & service (21%)',
+        sumTotalLabel: 'Total nett', sumDepositLabel: 'Refundable check-in deposit (max Rp 1.5M)',
+        bPayLabel: 'Payment preference (simulation — no real charge):',
+        privacyConsent: 'I agree to the use of my details for this simulation (sample privacy policy under PDP Law).',
+        bSubmitBtn: 'Create booking summary', trustCue: 'Free cancellation H-1 on Flexible rates · No hidden card fees',
+        recSub: 'Booking summary (simulation)', recStatus: 'Pending confirmation',
+        recNameLabel: 'Name & contact', recRoomLabel: 'Room & guests', recDatesLabel: 'Dates', recPayLabel: 'Payment',
+        recPrint: 'Print / save', recWa: 'Send via WhatsApp', closeBtn: 'Close',
+        cookieText: 'This demo stores your language preference in your browser.', cookieBtn: 'Got it',
+        nightUnit: 'Night(s)', simLabel: '(Simulated)', stickyDefault: 'From (sample nett)',
+        pillowOpts: ['Standard', 'Soft', 'Firm'],
+        occasionOpts: ['None', 'Birthday', 'Anniversary', 'Business trip'],
+        miceOpts: ['Meeting / MICE', 'Wedding / Engagement', 'Family gathering'],
+        legalDocs: {
+          privacy: ['Privacy policy (sample)', 'This is a sample privacy policy for demonstration. Replace with an official PDP Law-compliant policy prior to launch.'],
+          terms: ['Terms & conditions (sample)', 'Check-in 14:00, check-out 12:00. Complimentary 2-hour late checkout for direct bookings (subject to availability). Extending to 16:00 is Rp 200,000. Deposit Rp 300,000/night (max Rp 1.5M) refunded at check-out.'],
+          refund: ['Refund policy (sample)', 'Flexible rates offer free cancellation until 14:00 the day prior. Non-Refundable rates cannot be canceled or refunded.']
+        }
+      },
+      zh: {
+        skipToRooms: '跳转至客房',
+        navStory: '故事', navRooms: '客房', navGallery: '图集', navFacilities: '设施与餐饮', navEvents: '活动', navLocation: '位置', navBook: '预订',
+        heroMeta: '精品酒店 • 三宝垄南部',
+        heroTagline: '三宝垄市中心的宁静居所，融合本地咖啡、蜡染细节与从容贴心的服务。',
+        heroCtaBook: '官网直订', heroCtaCheck: '查询空房',
+        trustStripLeft: '示例展示数据：Google 4.6/5 · 清真与CHSE（仅作演示）',
+        trustStripRight: '演示网站 — 非实际运营酒店',
+        labelCheckin: '入住日期', labelCheckout: '退房日期', labelGuests: '入住人数',
+        shareSearchBtn: '复制日期链接', shareCopied: '已复制链接！',
+        errInvalidDates: '请检查日期：入住不能早于今天，退房必须在入住之后。',
+        directLine: '官网直订（最优价）：比OTA更划算 · 欢迎饮品 · 免费延迟退房2小时（视房态） · 高速Wi-Fi',
+        storyTitle: '静谧栖居三宝垄中心',
+        storyBody: 'Akbar Tower为喜爱安静氛围的商务旅客与家庭打造。温润柚木、沿海蜡染织物与中爪哇手冲咖啡相伴每个清晨。',
+        storyHighlight: '本地烘焙咖啡 · 沿海蜡染织物 · 三宝垄风味美食',
+        ecoNote: '环保承诺：减少一次性塑料瓶，并直接支持中爪哇本地咖啡农。',
+        roomsTitle: '客房与套房', roomsSub: '点击“查看房内”提前感受氛围与完整设施细节。',
+        catAll: '全部', catSuite: '套房', catExec: '行政房', catDeluxe: '豪华房', catAccessible: '无障碍房',
+        sampleNettNight: '示例净价 / 晚', detailBtn: '查看房内', selectRoomBtn: '选择客房',
+        detailPackageLabel: '预览入住方案：', detailWaBtn: 'WhatsApp 咨询', askWaShort: 'WhatsApp 咨询',
+        specSleep: '睡眠与舒适', specBath: '卫浴设施', specWork: '办公与娱乐',
+        emptyRoomsMsg: '当前筛选条件下暂无客房。', resetFilterBtn: '显示适合该人数的全部客房',
+        longStayLine: '需要长住/商务协议价或正式发票？', longStayCta: '联系商务团队 ↗',
+        galTitle: '酒店氛围', galNote: '点击查看大图 · 示意图（Unsplash）',
+        facTitle: '酒店设施', facClickHint: '点击每项设施查看照片、开放时间与详情 →',
+        diningTitle: 'Karsa Kitchen 餐厅',
+        diningDesc: '供应三宝垄沿海菜肴与印尼经典美食。早餐06:00–10:30，午餐12:00–15:00，晚餐18:00–22:30。',
+        rsTitle: '客房送餐菜单（24小时）', rsNote: '点击菜品查看图片与介绍（示例）。',
+        eventsTitle: '会议与婚宴',
+        eventsDesc: '适合董事会议、订婚、小型婚礼与家庭聚会，最多容纳250位宾客。',
+        eventsSampleNote: '以上价格仅为演示示例。',
+        miceFormTitle: '通过 WhatsApp 咨询',
+        miceFormSub: '填写活动简况即可直接发送给活动团队（模拟）。',
+        phMiceName: '姓名 / 公司', phContact: 'WhatsApp / 邮箱',
+        miceSubmit: '发送至 WhatsApp',
+        revTitle: '住客评价', revSampleBadge: '演示用示例评价',
+        locTitle: '三宝垄位置', quickWaBtn: 'WhatsApp 快速咨询', faqTitle: '重要须知',
+        mapFacadeDesc: '点击下方按钮加载互动地图，以保持页面流畅。', mapLoadBtn: '加载互动地图',
+        faq1Q: '入住、退房与延迟退房',
+        faq1A: '14:00后入住，12:00前退房。官网直订可享免费延迟退房至14:00（2小时，视房态）；延至16:00需加收Rp 200,000。',
+        faq2Q: '押金与取消政策',
+        faq2A: '入住时收取每晚Rp 300,000可退还押金（长住最高Rp 1,500,000）。弹性房价可于入住前一天14:00前免费取消。',
+        faq3Q: '停车、代客泊车与充电',
+        faq3A: '住客享免费地下停车（限高2.1米）与代客泊车，并配有电动车充电桩。',
+        faq4Q: '儿童、宠物与吸烟',
+        faq4A: '6岁以下儿童不占床免费（儿童早餐Rp 75,000）。谢绝宠物。所有客房禁烟。',
+        faq5Q: '机场与车站接送',
+        faq5A: '预订时可添加机场或车站单程接送，参考费用Rp 350,000。',
+        footerDemoDesc: '酒店概念演示网站。所有数据、地址、评价与政策均为示例。',
+        footerPicTitle: '联系方式（24小时备用）', footerLegalTitle: '政策文件',
+        legalPrivacy: '隐私政策（示例）', legalTerms: '条款与条件（示例）', legalRefund: '退款政策（示例）',
+        footerNote: '示例数据 — 可随时替换为酒店正式信息',
+        bModalTitle: '预订客房', bModalSub: '预订模拟。初始状态：等待确认。',
+        bGuestName: '住客姓名', bGuestContact: 'WhatsApp / 邮箱', bRoomQty: '间数', bRoomType: '房型',
+        bRatePlan: '价格计划', rateRoomOnlyTitle: '净房', rateRoomOnlySub: '弹性 · 前一天免费取消',
+        rateBfTitle: '含早餐', rateBfSub: '+Rp 15万/晚/间', rateNonRefTitle: '不可退款', rateNonRefSub: '房费立减10%',
+        bPromo: '优惠码（仅限房费）', promoOk: '已应用 SEMARANG10（房费9折）。', promoBad: '优惠码无效。',
+        bArrival: '预计抵达时间', bPillow: '枕头偏好', bOccasion: '入住场合',
+        bAddonsTitle: '可选附加服务（不参与优惠折扣）',
+        addonAirport: '机场/车站接送', addonSpa: '水疗套餐', addonLate: '延迟退房至16:00',
+        bLateNote: '官网直订已含免费延迟退房2小时（12:00→14:00）。Rp 200,000选项为延至16:00。',
+        sumWeekendLabel: '周末调价（+Rp 10万/晚）',
+        sumAddonLabel: '附加服务（无折扣）', sumDiscLabel: '房费折扣', sumTaxLabel: '已含税费与服务费（21%）',
+        sumTotalLabel: '总净价', sumDepositLabel: '入住押金（最高Rp 150万）',
+        bPayLabel: '支付方式偏好（模拟，不实际扣款）：',
+        privacyConsent: '我同意将上述信息用于本次模拟预订（示例隐私政策）。',
+        bSubmitBtn: '生成预订摘要', trustCue: '弹性房价前一天免费取消 · 无隐藏刷卡费用',
+        recSub: '预订摘要（模拟）', recStatus: '等待确认',
+        recNameLabel: '姓名与联系', recRoomLabel: '房型与人数', recDatesLabel: '日期', recPayLabel: '支付方式',
+        recPrint: '打印 / 保存', recWa: '发送至 WhatsApp', closeBtn: '关闭',
+        cookieText: '本演示网站仅在您的浏览器中保存语言偏好。', cookieBtn: '知道了',
+        nightUnit: '晚', simLabel: '(模拟)', stickyDefault: '净价起（示例）',
+        pillowOpts: ['标准', '柔软', '偏硬'],
+        occasionOpts: ['无', '生日', '纪念日', '商务出差'],
+        miceOpts: ['会议 / MICE', '婚礼 / 订婚', '家庭聚会'],
+        legalDocs: {
+          privacy: ['隐私政策（示例）', '此为演示用隐私政策。正式上线前请替换为符合当地法规的正式文件。'],
+          terms: ['条款与条件（示例）', '14:00入住，12:00退房。直订可享免费延迟退房至14:00（视房态），延至16:00加收Rp 200,000。押金Rp 300,000/晚（最高Rp 150万），退房时退还。'],
+          refund: ['退款政策（示例）', '弹性房价可于前一天14:00前免费取消；不可退房价不可取消或退款。']
+        }
+      }
+    };
+
+    const roomsData = [
+      {
+        id: 'deluxe-king', category: 'deluxe', name: 'Deluxe King',
+        size: '28 m²', floor: 'Lt. 5–8', view: 'City View', bed: 'King (180×200 cm)',
+        occupancy: { id: '2 dewasa + 1 anak', en: '2 adults + 1 child', zh: '2成人+1儿童' }, maxGuests: 2,
+        price: 750000,
+        atmosphere: {
+          id: 'Begitu pintu terbuka, hangatnya lantai kayu dan pencahayaan lembut langsung menyambut—ruang istirahat tenang setelah seharian di tengah kota Semarang.',
+          en: 'Warm wood tones and soft lighting welcome you the moment you step in—a serene retreat after a busy day in Semarang.',
+          zh: '推门而入，温润木色调与柔和灯光迎面而来——在三宝垄忙碌一天后的宁静休憩空间。'
+        },
+        specs: {
+          sleep: { id: ['Kasur King 180×200 cm', 'Sprei katun dingin', 'Tenun batik pesisir', 'Tirai blackout penuh'], en: ['King bed 180×200 cm', 'Crisp cotton linen', 'Coastal batik accents', 'Full blackout curtains'], zh: ['180×200大床', '亲肤纯棉床品', '沿海蜡染装饰', '全遮光窗帘'] },
+          bath: { id: ['Shower air panas deras', 'Pengering rambut', 'Perlengkapan mandi lokal', 'Handuk katun tebal'], en: ['Rain hot shower', 'Hairdryer', 'Local botanical toiletries', 'Plush cotton towels'], zh: ['热水淋浴', '吹风机', '本地洗浴用品', '厚实纯棉毛巾'] },
+          work: { id: ['Meja kerja tenang', 'Smart TV 43"', 'Wi-Fi cepat & brankas', 'Ketel & kopi Jawa Tengah'], en: ['Quiet work desk', '43" Smart TV', 'Fast Wi-Fi & safe', 'Kettle & local coffee'], zh: ['安静书桌', '43寸智能电视', '高速Wi-Fi与保险箱', '电水壶与本地咖啡'] }
+        },
+        amenities: {
+          id: 'Smart TV 43" · Brankas · Minibar · Ketel listrik & kopi lokal · Shower air panas',
+          en: '43" Smart TV · Safe · Minibar · Kettle & local coffee · Hot shower',
+          zh: '43寸智能电视 · 保险箱 · 迷你吧 · 电水壶与本地咖啡 · 热水淋浴'
+        },
+        images: [
+          'https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1000&q=80',
+          'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1000&q=80',
+          'https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=1000&q=80'
+        ]
+      },
+      {
+        id: 'accessible-deluxe', category: 'accessible', name: 'Deluxe Accessible',
+        size: '30 m²', floor: 'Lt. 2 (dekat lift)', view: 'Courtyard View', bed: 'King / Twin',
+        occupancy: { id: '2 dewasa', en: '2 adults', zh: '2成人' }, maxGuests: 2,
+        price: 750000,
+        atmosphere: {
+          id: 'Dirancang lapang tanpa anak tangga dengan jarak singkat ke lift—membuat setiap tamu bergerak dengan nyaman, aman, dan mandiri.',
+          en: 'Thoughtfully spacious and step-free near the lift—ensuring comfort, safety, and independence for every guest.',
+          zh: '靠近电梯的无障碍宽敞设计，无门槛通行，让每一位宾客都住得舒适安心。'
+        },
+        specs: {
+          sleep: { id: ['Opsi King / Twin', 'Akses jalur kursi roda', 'Pintu masuk lebar 92 cm', 'Sakelar lampu terjangkau'], en: ['King / Twin options', 'Wheelchair turning space', '92 cm wide doorway', 'Lowered light switches'], zh: ['大床/双床可选', '轮椅回转空间', '92厘米宽门', '低位灯光开关'] },
+          bath: { id: ['Pegangan aman stainless', 'Bangku shower lipat', 'Kloset ergonomis 45 cm', 'Lantai anti-selip'], en: ['Stainless grab bars', 'Folding shower seat', '45 cm ergonomic toilet', 'Non-slip floor'], zh: ['不锈钢扶手', '折叠淋浴椅', '45厘米无障碍马桶', '防滑地砖'] },
+          work: { id: ['Smart TV 43"', 'Brankas & minibar', 'Wi-Fi cepat', 'Ketel & kopi lokal'], en: ['43" Smart TV', 'Safe & minibar', 'Fast Wi-Fi', 'Kettle & local coffee'], zh: ['43寸智能电视', '保险箱与迷你吧', '高速Wi-Fi', '电水壶与本地咖啡'] }
+        },
+        amenities: {
+          id: 'Pintu lebar 92 cm · Pegangan kamar mandi & bangku shower lipat · Kloset ergonomis 45 cm',
+          en: '92 cm wide doorway · Grab bars & folding shower seat · 45 cm ergonomic toilet',
+          zh: '92厘米宽门 · 浴室扶手与折叠淋浴椅 · 45厘米无障碍马桶'
+        },
+        images: [
+          'https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=1000&q=80',
+          'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1000&q=80'
+        ]
+      },
+      {
+        id: 'executive-king', category: 'executive', name: 'Executive King',
+        size: '34 m²', floor: 'Lt. 9–11', view: 'City / Pool View', bed: 'King (180×200 cm)',
+        occupancy: { id: '2 dewasa + 1 anak', en: '2 adults + 1 child', zh: '2成人+1儿童' }, maxGuests: 2,
+        price: 980000,
+        atmosphere: {
+          id: 'Di lantai yang lebih tinggi dengan sudut kerja lapang dan bathtub terpisah—pas untuk menyelesaikan pekerjaan dengan tenang lalu berendam sore hari.',
+          en: 'Set on higher floors with a spacious work corner and separate bathtub—ideal for focused work followed by a quiet evening soak.',
+          zh: '位于高层，配备宽敞办公角与独立浴缸——专注工作后尽享惬意泡澡时光。'
+        },
+        specs: {
+          sleep: { id: ['Kasur King 180×200 cm', 'Lantai 9–11 lebih hening', 'Sofa santai sudut jendela', 'Pilihan bantal lembut/padat'], en: ['King bed 180×200 cm', 'Quiet floors 9–11', 'Window lounge chair', 'Soft/firm pillow menu'], zh: ['180×200大床', '9–11安静楼层', '窗边休闲椅', '枕头软硬可选'] },
+          bath: { id: ['Bathtub terpisah', 'Rain shower air panas', 'Jubah mandi katun', 'Pengering rambut'], en: ['Separate bathtub', 'Hot rain shower', 'Cotton bathrobes', 'Hairdryer'], zh: ['独立浴缸', '雨林热水花洒', '纯棉浴袍', '吹风机'] },
+          work: { id: ['Smart TV 50"', 'Brankas ukuran laptop', 'Meja kerja ergonomis', 'Set teh & kopi lokal'], en: ['50" Smart TV', 'Laptop-sized safe', 'Ergonomic work desk', 'Local coffee & tea set'], zh: ['50寸智能电视', '笔记本保险箱', '人体工学书桌', '本地茶咖具'] }
+        },
+        amenities: {
+          id: 'Smart TV 50" · Brankas laptop · Rain shower & bathtub terpisah',
+          en: '50" Smart TV · Laptop safe · Rain shower & separate bathtub',
+          zh: '50寸智能电视 · 笔记本保险箱 · 雨林花洒与独立浴缸'
+        },
+        images: [
+          'https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1000&q=80',
+          'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1000&q=80',
+          'https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?auto=format&fit=crop&w=1000&q=80'
+        ]
+      },
+      {
+        id: 'family-executive', category: 'executive', name: 'Family Executive',
+        size: '42 m²', floor: 'Lt. 6–10', view: 'Courtyard View', bed: 'King + Extra Bed',
+        occupancy: { id: '3 dewasa', en: '3 adults', zh: '3成人' }, maxGuests: 3,
+        price: 1350000,
+        atmosphere: {
+          id: 'Ruang keluarga 42 m² yang lapang untuk berkumpul bersama orang tersayang, dengan akses cepat menuju kolam renang dan area bermain anak.',
+          en: 'A generous 42 m² family space for gathering together, with easy access to the pool and kids’ play area.',
+          zh: '42平方米宽敞家庭空间，轻松前往泳池与儿童游乐区，尽享亲子时光。'
+        },
+        specs: {
+          sleep: { id: ['Kasur King + Extra Bed', 'Sofa keluarga lega', 'Tirai blackout', 'Kapasitas 3 dewasa'], en: ['King + Extra Bed', 'Family sofa', 'Blackout curtains', 'Fits 3 adults'], zh: ['大床+加床', '家庭沙发', '遮光窗帘', '可住3成人'] },
+          bath: { id: ['Kamar mandi luas', 'Shower air panas', 'Perlengkapan mandi keluarga', 'Pengering rambut'], en: ['Spacious bathroom', 'Hot shower', 'Family toiletries', 'Hairdryer'], zh: ['宽敞卫浴', '热水淋浴', '家庭洗浴用品', '吹风机'] },
+          work: { id: ['Smart TV 50"', 'Brankas & minibar', 'Wi-Fi cepat', 'Ketel & set teh/kopi'], en: ['50" Smart TV', 'Safe & minibar', 'Fast Wi-Fi', 'Kettle & tea/coffee set'], zh: ['50寸智能电视', '保险箱与迷你吧', '高速Wi-Fi', '电水壶与茶咖具'] }
+        },
+        amenities: {
+          id: 'Smart TV 50" · Sofa keluarga & kamar mandi luas dengan shower',
+          en: '50" Smart TV · Family sofa & spacious shower bathroom',
+          zh: '50寸智能电视 · 家庭沙发与宽敞淋浴间'
+        },
+        images: [
+          'https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=1000&q=80',
+          'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1000&q=80'
+        ]
+      },
+      {
+        id: 'akbar-signature-suite', category: 'suite', name: 'Akbar Signature Suite',
+        size: '56 m²', floor: 'Lt. 12–14', view: 'Panorama Semarang', bed: 'Super King (200×200 cm)',
+        occupancy: { id: '4 dewasa', en: '4 adults', zh: '4成人' }, maxGuests: 4,
+        price: 1950000,
+        atmosphere: {
+          id: 'Suite tertinggi kami dengan jendela panorama kota Semarang, ruang tamu terpisah untuk menerima tamu, dan bathtub marmer yang menenangkan.',
+          en: 'Our highest suite with panoramic Semarang city views, a separate living room for hosting, and a serene marble bathtub.',
+          zh: '酒店最高楼层套房，享有三宝垄全景视野、独立会客厅与静谧大理石浴缸。'
+        },
+        specs: {
+          sleep: { id: ['Super King 200×200 cm', 'Ruang tamu terpisah', 'Panorama kota Semarang', 'Jubah & sandal premium'], en: ['Super King 200×200 cm', 'Separate living room', 'Panoramic city view', 'Premium robes & slippers'], zh: ['200×200超大床', '独立客厅', '城市全景', '高级浴袍与拖鞋'] },
+          bath: { id: ['Bathtub marmer', 'Rain shower terpisah', 'Wastafel ganda', 'Amenitas eksklusif'], en: ['Marble bathtub', 'Separate rain shower', 'Double vanity', 'Exclusive toiletries'], zh: ['大理石浴缸', '独立雨林花洒', '双人洗手台', '精选洗浴用品'] },
+          work: { id: ['Smart TV 55"', 'Mesin kopi kapsul', 'Minibar lengkap', 'Brankas & Wi-Fi prioritas'], en: ['55" Smart TV', 'Espresso machine', 'Stocked minibar', 'Safe & priority Wi-Fi'], zh: ['55寸智能电视', '胶囊咖啡机', '丰富迷你吧', '保险箱与高速Wi-Fi'] }
+        },
+        amenities: {
+          id: 'Smart TV 55" · Mesin kopi · Bathtub marmer & ruang tamu terpisah',
+          en: '55" Smart TV · Coffee machine · Marble bathtub & separate living room',
+          zh: '55寸智能电视 · 咖啡机 · 大理石浴缸与独立客厅'
+        },
+        images: [
+          'https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1000&q=80',
+          'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1000&q=80',
+          'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1000&q=80'
+        ]
+      }
+    ];
+
+    const facilitiesData = [
+      {
+        id: 'pool',
+        img: 'https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?auto=format&fit=crop&w=1000&q=80',
+        tag: { id: 'Relaksasi', en: 'Leisure', zh: '休闲' },
+        title: { id: 'Kolam renang', en: 'Swimming pool', zh: '游泳池' },
+        short: { id: 'Buka 06.00 – 20.00 WIB. Wajib pakaian renang.', en: 'Open 06:00 – 20:00. Swimwear required.', zh: '06:00–20:00开放，需着泳装。' },
+        story: { id: 'Kolam semi-terbuka bernuansa teduh—tempat yang pas untuk berenang santai di pagi hari atau melepas penat sore bersama keluarga.', en: 'A shaded semi-outdoor pool ideal for a refreshing morning lap or unhurried afternoon with family.', zh: '半露天清凉泳池，适合晨泳或午后亲子休闲。' },
+        details: {
+          id: ['Jam operasional: 06.00 – 20.00 WIB', 'Handuk kolam tersedia gratis di meja petugas', 'Anak di bawah 12 tahun wajib didampingi orang tua'],
+          en: ['Hours: 06:00 – 20:00', 'Complimentary pool towels available', 'Children under 12 must be accompanied by an adult'],
+          zh: ['开放时间：06:00–20:00', '免费提供泳池毛巾', '12岁以下儿童须由成人陪同']
+        }
+      },
+      {
+        id: 'wellness',
+        img: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=80',
+        tag: { id: 'Kebugaran', en: 'Wellness', zh: '健康' },
+        title: { id: 'Kebugaran & spa', en: 'Fitness & spa', zh: '健身与水疗' },
+        short: { id: 'Gym 24 jam, ruang spa (09.00 – 22.00 WIB), & area anak.', en: '24-hour gym, spa (09:00 – 22:00), & kids area.', zh: '24小时健身房、水疗及儿童区。' },
+        story: { id: 'Tetap bugar kapan pun di gym 24 jam, lalu pulihkan energi dengan pijat tradisional Jawa di ruang spa yang tenang.', en: 'Keep your routine at the 24-hour gym, then unwind with a traditional Javanese massage in our calm spa suites.', zh: '24小时保持活力，并在静谧水疗室体验传统爪哇按摩。' },
+        details: {
+          id: ['Gym: buka 24 jam dengan kartu kunci kamar', 'Spa & salon: 09.00 – 22.00 WIB (reservasi disarankan)', 'Area bermain anak tersedia di lantai 2'],
+          en: ['Gym: 24-hour access via room keycard', 'Spa & salon: 09:00 – 22:00 (booking recommended)', 'Kids play corner on Floor 2'],
+          zh: ['健身房：凭房卡24小时使用', '水疗与美发：09:00–22:00（建议预约）', '儿童游乐角位于二楼']
+        }
+      },
+      {
+        id: 'service',
+        img: 'https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=1000&q=80',
+        tag: { id: 'Pelayanan', en: 'Service', zh: '服务' },
+        title: { id: 'Layanan 24 jam', en: '24-hour service', zh: '24小时服务' },
+        short: { id: 'Resepsionis, valet gratis, & charging mobil listrik.', en: 'Reception, free valet & EV charging.', zh: '前台、免费代客泊车及充电桩。' },
+        story: { id: 'Tiba larut malam atau berangkat subuh? Tim resepsionis, valet gratis, dan stasiun pengisian EV kami selalu siap membantu.', en: 'Arriving late or departing at dawn? Our reception, free valet, and EV charging stations are ready around the clock.', zh: '无论深夜抵达还是清晨出发，前台、免费代客泊车与充电桩全天候为您服务。' },
+        details: {
+          id: ['Parkir basement gratis (tinggi maks. 2,1 meter)', 'Layanan valet gratis untuk seluruh tamu menginap', 'Stasiun pengisian daya kendaraan listrik (EV) tersedia'],
+          en: ['Free basement parking (max. height 2.1m)', 'Complimentary valet for staying guests', 'EV charging station on site'],
+          zh: ['免费地下停车（限高2.1米）', '住客享免费代客泊车', '配备电动车充电桩']
+        }
+      },
+      {
+        id: 'access',
+        img: 'https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=1000&q=80',
+        tag: { id: 'Aksesibilitas', en: 'Accessibility', zh: '无障碍' },
+        title: { id: 'Ibadah & aksesibilitas', en: 'Prayer & accessibility', zh: '祈祷与无障碍' },
+        short: { id: 'Musala lantai 2, ramp, lift braille, & kamar difabel.', en: 'Prayer room, ramps, braille lift & accessible rooms.', zh: '祈祷室、坡道、盲文电梯及无障碍房。' },
+        story: { id: 'Setiap tamu berhak merasa diterima. Seluruh area publik terhubung jalur bebas hambatan dengan fasilitas ibadah yang bersih dan tenang.', en: 'Every guest deserves to feel welcome, with step-free public routes and a quiet, clean prayer room.', zh: '所有公共区域均设无障碍通道，并提供整洁安静的祈祷室。' },
+        details: {
+          id: ['Musala bersih & terpisah pria/wanita di lantai 2', 'Petunjuk arah kiblat & sajadah tersedia di kamar', 'Akses ramp kursi roda & lift dengan tombol braille'],
+          en: ['Clean prayer room on Floor 2', 'Qibla direction & prayer mat available in room', 'Wheelchair ramps & braille elevator buttons'],
+          zh: ['二楼设有整洁祈祷室', '客房内配有朝向标示与礼拜毯', '设轮椅坡道与盲文电梯按钮']
+        }
+      }
+    ];
+
+    const roomServiceData = [
+      {
+        name: 'Soto Bangkong & Nasi Putih', price: 'Rp 65.000',
+        img: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80',
+        story: { id: 'Kuah kaldu bening rempah khas Semarang dengan suwiran ayam kampung, soun, dan tauge segar—hangat untuk makan malam tenang di kamar.', en: 'Classic Semarang clear spiced broth with shredded free-range chicken and fresh herbs.', zh: '三宝垄经典香料清汤鸡丝饭，暖胃又满足。' }
+      },
+      {
+        name: 'Tahu Gimbal Pesisir', price: 'Rp 55.000',
+        img: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80',
+        story: { id: 'Tahu goreng renyah, bakwan udang gimbal, lontong, dan siraman bumbu kacang petis khas pesisir Semarang.', en: 'Crispy tofu, prawn fritters, rice cake, and savory peanut-petis sauce.', zh: '酥脆豆腐配炸虾饼与三宝垄特色花生酱。' }
+      },
+      {
+        name: 'Lumpia Rebung Semarang (3 pcs)', price: 'Rp 48.000',
+        img: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80',
+        story: { id: 'Kulit lumpia tipis renyah berisi rebung muda manis gurih, disajikan hangat dengan saus kental dan cabai rawit.', en: 'Crispy golden spring rolls filled with sweet-savory bamboo shoots and signature sauce.', zh: '三宝垄金黄酥脆春卷，内含鲜嫩竹笋馅。' }
+      },
+      {
+        name: 'Nasi Goreng Babat / Ayam', price: 'Rp 75.000',
+        img: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80',
+        story: { id: 'Nasi goreng beraroma bawang dan kecap manis khas Jawa Tengah, disajikan bersama telur mata sapi dan acar segar.', en: 'Smoky Javanese fried rice topped with a sunny-side-up egg and pickles.', zh: '香气四溢的中爪哇风味炒饭，配煎蛋与爽口泡菜。' }
+      },
+      {
+        name: 'Club Sandwich & Kentang Goreng', price: 'Rp 85.000',
+        img: 'https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=80',
+        story: { id: 'Roti panggang tiga lapis dengan dada ayam, telur, sayuran segar, dan kentang goreng renyah—teman pas saat bekerja di kamar.', en: 'Triple-decker toasted sandwich with grilled chicken, egg, greens, and crispy fries.', zh: '三层烤三明治配鸡肉、煎蛋与香脆薯条。' }
+      },
+      {
+        name: 'Kopi Susu Gula Aren Lokal', price: 'Rp 38.000',
+        img: 'https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80',
+        story: { id: 'Espresso dari biji kopi sangrai Jawa Tengah dipadukan susu segar dan manis alami gula aren.', en: 'Central Java roasted espresso paired with fresh milk and organic palm sugar.', zh: '中爪哇本地烘焙浓缩咖啡，融合鲜奶与椰糖。' }
+      },
+      {
+        name: 'Wedang Jahe Rempah', price: 'Rp 32.000',
+        img: 'https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80',
+        story: { id: 'Seduhan jahe bakar, serai, dan kayu manis hangat untuk menenangkan tubuh sebelum istirahat malam.', en: 'Warm roasted ginger, lemongrass, and cinnamon infusion for restful evenings.', zh: '暖身烤姜、香茅与肉桂草本茶饮。' }
+      }
+    ];
+
+    function renderFacilities() {
+      const grid = document.getElementById('facilities-grid');
+      grid.innerHTML = facilitiesData.map(f => `
+        <button type="button" onclick="openFacilityModal('${f.id}')" class="fac-card p-5 text-left flex flex-col justify-between gap-3 group cursor-pointer">
+          <div>
+            <span class="block text-[11px] uppercase tracking-[0.1em] text-terracotta mb-1">${f.tag[currentLang]}</span>
+            <strong class="block text-ink text-[16px] font-medium mb-1.5 group-hover:text-terracotta transition-colors">${f.title[currentLang]}</strong>
+            <p class="text-muted leading-relaxed text-[13px]">${f.short[currentLang]}</p>
+          </div>
+          <span class="text-[12px] text-ink underline underline-offset-4 pt-2">${currentLang === 'en' ? 'View details →' : currentLang === 'zh' ? '查看详情 →' : 'Lihat detail →'}</span>
+        </button>
+      `).join('');
+    }
+
+    function renderRoomService() {
+      const list = document.getElementById('room-service-list');
+      list.innerHTML = roomServiceData.map((m, idx) => `
+        <button type="button" onclick="openMenuModal(${idx})" class="w-full flex justify-between items-center py-2.5 text-left hover:text-terracotta transition-colors gap-3">
+          <span>${m.name}</span>
+          <span class="font-medium shrink-0">${m.price}</span>
+        </button>
+      `).join('');
+    }
+
+    function openFacilityModal(id) {
+      const f = facilitiesData.find(x => x.id === id);
+      if (!f) return;
+      pageReturnFocusEl = document.activeElement;
+      document.getElementById('i-img').src = f.img;
+      document.getElementById('i-img').alt = f.title[currentLang];
+      document.getElementById('i-tag').textContent = f.tag[currentLang];
+      document.getElementById('i-title').textContent = f.title[currentLang];
+      document.getElementById('i-sub').textContent = f.short[currentLang];
+      document.getElementById('i-story').textContent = f.story[currentLang];
+      document.getElementById('i-details').innerHTML = f.details[currentLang].map(d => `<p>• ${d}</p>`).join('');
+      const waMsg = `Halo Akbar Tower Semarang (Demo), saya ingin bertanya tentang fasilitas: ${f.title.id}.`;
+      document.getElementById('i-wa-btn').href = `https://wa.me/6287752752127?text=${encodeURIComponent(waMsg)}`;
+      infoModal.classList.add('open');
+      updateMobileBar();
+      document.body.style.overflow = 'hidden';
+      setTimeout(() => document.getElementById('i-close-btn').focus(), 40);
+    }
+
+    function openMenuModal(idx) {
+      const m = roomServiceData[idx];
+      if (!m) return;
+      pageReturnFocusEl = document.activeElement;
+      document.getElementById('i-img').src = m.img;
+      document.getElementById('i-img').alt = m.name;
+      document.getElementById('i-tag').textContent = 'Room Service (24 Jam)';
+      document.getElementById('i-title').textContent = m.name;
+      document.getElementById('i-sub').textContent = `${m.price} nett (contoh demo)`;
+      document.getElementById('i-story').textContent = m.story[currentLang];
+      document.getElementById('i-details').innerHTML = `<p>• ${currentLang === 'en' ? 'Prepared fresh to order and delivered to your room.' : currentLang === 'zh' ? '现点现做，直接送至客房。' : 'Dimasak hangat saat dipesan dan diantar langsung ke kamar Anda.'}</p>`;
+      const waMsg = `Halo Akbar Tower Semarang (Demo), saya ingin bertanya tentang menu room service: ${m.name} (${m.price}).`;
+      document.getElementById('i-wa-btn').href = `https://wa.me/6287752752127?text=${encodeURIComponent(waMsg)}`;
+      infoModal.classList.add('open');
+      updateMobileBar();
+      document.body.style.overflow = 'hidden';
+      setTimeout(() => document.getElementById('i-close-btn').focus(), 40);
+    }
+
+    function closeInfoModal() {
+      infoModal.classList.remove('open');
+      updateMobileBar();
+      if (!anyModalOpen()) document.body.style.overflow = '';
+      if (pageReturnFocusEl) pageReturnFocusEl.focus();
+    }
+
+    const galleryPhotos = [
+      ['Lobi Utama', 'Main Lobby', '大堂', 'https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=700&q=78'],
+      ['Kolam Renang', 'Swimming Pool', '游泳池', 'https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?auto=format&fit=crop&w=700&q=78'],
+      ['Kamar Mandi Marmer', 'Marble Bathroom', '大理石浴室', 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=700&q=78'],
+      ['Karsa Kitchen', 'Karsa Kitchen', 'Karsa Kitchen 餐厅', 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=78'],
+      ['Kopi Lokal Pagi', 'Morning Local Coffee', '本地手冲咖啡', 'https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=700&q=78'],
+      ['Ruang Acara', 'Event Space', '宴会与会议厅', 'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=700&q=78']
+    ];
+
+    function renderGallery() {
+      const li = currentLang === 'en' ? 1 : currentLang === 'zh' ? 2 : 0;
+      document.getElementById('mini-gallery').innerHTML = galleryPhotos.map((p, i) => `
+        <figure class="bg-alabaster overflow-hidden cursor-pointer group" onclick="openLightbox(${i})" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLightbox(${i});}">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="${p[3]}" width="700" height="525" decoding="async" onerror="this.src='https://placehold.co/700x525/EFECE6/1F1D1B?text=${encodeURIComponent(p[li])}'" alt="${p[li]} — Akbar Tower Semarang" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          </div>
+          <figcaption class="px-3 py-2 text-[12px] text-ink">${p[li]}</figcaption>
+        </figure>
+      `).join('');
+    }
+
+    function openLightbox(idx) {
+      pageReturnFocusEl = document.activeElement;
+      const p = galleryPhotos[idx];
+      const li = currentLang === 'en' ? 1 : currentLang === 'zh' ? 2 : 0;
+      document.getElementById('lb-img').src = p[3].replace('w=700', 'w=1400');
+      document.getElementById('lb-img').alt = p[li];
+      document.getElementById('lb-caption').textContent = p[li];
+      lightboxModal.classList.add('open');
+      updateMobileBar();
+      document.body.style.overflow = 'hidden';
+      setTimeout(() => document.getElementById('lb-close-btn').focus(), 40);
+    }
+    function closeLightbox() {
+      lightboxModal.classList.remove('open');
+      updateMobileBar();
+      if (!anyModalOpen()) document.body.style.overflow = '';
+      if (pageReturnFocusEl) pageReturnFocusEl.focus();
+    }
+
+    const slideMap = {};
+    roomsData.forEach(r => slideMap[r.id] = 0);
+    let activeCategory = 'all';
+    let selectedRate = 'room-only';
+    let selectedPayment = 'QRIS';
+    let avValid = true;
+    let activeDetailRoom = null;
+    let activeDetailImgIdx = 0;
+    let activeDetailRate = 'room-only';
+
+    const avIn = document.getElementById('av-checkin');
+    const avOut = document.getElementById('av-checkout');
+    const avGuests = document.getElementById('av-guests');
+    const avError = document.getElementById('av-error');
+    const avStatus = document.getElementById('av-status');
+    const avNightsBadge = document.getElementById('av-nights-badge');
+
+    const bRoom = document.getElementById('b-room');
+    const bQty = document.getElementById('b-qty');
+    const bIn = document.getElementById('b-checkin');
+    const bOut = document.getElementById('b-checkout');
+    const bPromo = document.getElementById('b-promo');
+    const bDateError = document.getElementById('b-date-error');
+    const bSubmitBtn = document.getElementById('b-submit-btn');
+
+    function populateSelects() {
+      const t = i18n[currentLang];
+      document.getElementById('b-pillow').innerHTML = t.pillowOpts.map(v => `<option value="${v}">${v}</option>`).join('');
+      document.getElementById('b-occasion').innerHTML = t.occasionOpts.map(v => `<option value="${v}">${v}</option>`).join('');
+      document.getElementById('m-type').innerHTML = t.miceOpts.map(v => `<option value="${v}">${v}</option>`).join('');
+      const prevRoom = bRoom.value;
+      bRoom.innerHTML = roomsData.map(r => `<option value="${r.id}">${r.name} — ${formatRp(r.price)} nett</option>`).join('');
+      if (prevRoom) bRoom.value = prevRoom;
+    }
+
+    function setLanguage(lang) {
+      if (!i18n[lang]) lang = 'id';
+      currentLang = lang;
+      try { localStorage.setItem('akbar_lang', lang); } catch (e) {}
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-lang-btn]').forEach(btn => {
+        const active = btn.dataset.langBtn === lang;
+        const pad = btn.dataset.langCtx === 'mob' ? 'px-3' : 'px-2.5';
+        btn.className = active
+          ? `${pad} h-9 bg-ink text-alabaster transition-colors`
+          : `${pad} h-9 text-ink hover:bg-surface transition-colors`;
+      });
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.dataset.i18n;
+        if (i18n[lang][k]) el.textContent = i18n[lang][k];
+      });
+      document.querySelectorAll('[data-i18n-ph]').forEach(el => {
+        const k = el.dataset.i18nPh;
+        if (i18n[lang][k]) el.placeholder = i18n[lang][k];
+      });
+      const fx = formatFxHint(750000);
+      document.getElementById('hero-price-hint').textContent = fx
+        ? `From Rp 750.000 nett · ${fx}`
+        : 'Mulai Rp 750.000 nett (contoh)';
+      populateSelects();
+      renderGallery();
+      renderFacilities();
+      renderRoomService();
+      validateAvailability();
+      fitRooms();
+      calculateBooking();
+    }
+
+    function initDates() {
+      const today = new Date();
+      const tm = new Date(today.getFullYear(), today.getMonth(), today.getDate() + 1);
+      const tStr = getLocalDateString(today), tmStr = getLocalDateString(tm);
+      const params = new URLSearchParams(window.location.search);
+      const qIn = params.get('in'), qOut = params.get('out'), qG = params.get('g');
+      [avIn, bIn, document.getElementById('m-date')].forEach(el => { if (el) el.min = tStr; });
+      [avOut, bOut].forEach(el => { el.min = tmStr; });
+      avIn.value = qIn && qIn >= tStr ? qIn : tStr;
+      avOut.value = qOut && qOut > avIn.value ? qOut : tmStr;
+      bIn.value = avIn.value;
+      bOut.value = avOut.value;
+      if (qG && ['1','2','3','4'].includes(qG)) avGuests.value = qG;
+      document.getElementById('m-date').value = tStr;
+    }
+
+    function syncUrlParams() {
+      try {
+        const url = new URL(window.location.href);
+        url.searchParams.set('in', avIn.value);
+        url.searchParams.set('out', avOut.value);
+        url.searchParams.set('g', avGuests.value);
+        window.history.replaceState({}, '', url.toString());
+      } catch (e) {}
+    }
+
+    function copyShareLink() {
+      syncUrlParams();
+      const btn = document.getElementById('share-link-btn');
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(window.location.href).then(() => {
+          btn.textContent = i18n[currentLang].shareCopied;
+          setTimeout(() => { btn.textContent = i18n[currentLang].shareSearchBtn; }, 1800);
+        });
+      }
+    }
+
+    function validateAvailability() {
+      const nights = calculateNights(avIn.value, avOut.value);
+      const guests = parseInt(avGuests.value, 10) || 1;
+      const t = i18n[currentLang];
+      if (nights <= 0 || avIn.value < getLocalDateString(new Date())) {
+        avValid = false;
+        avError.textContent = t.errInvalidDates;
+        avError.classList.remove('hidden');
+        avNightsBadge.textContent = `0 ${t.nightUnit}`;
+        avStatus.textContent = '';
+        document.getElementById('sticky-sub').textContent = t.stickyDefault;
+      } else {
+        avValid = true;
+        avError.classList.add('hidden');
+        avNightsBadge.textContent = `${nights} ${t.nightUnit}`;
+        avStatus.textContent = `${avIn.value} – ${avOut.value} · ${guests}`;
+        document.getElementById('sticky-sub').textContent = `${nights} ${t.nightUnit} · ${guests} ${currentLang === 'en' ? 'guest(s)' : currentLang === 'zh' ? '人' : 'tamu'}`;
+        syncUrlParams();
+      }
+      renderRooms();
+    }
+
+    function resetCategoryFilter() {
+      activeCategory = 'all';
+      document.querySelectorAll('.filter-tab').forEach(b => b.classList.toggle('active', b.dataset.cat === 'all'));
+      renderRooms();
+    }
+
+    function renderRooms() {
+      const grid = document.getElementById('rooms-grid');
+      const guests = parseInt(avGuests.value, 10) || 1;
+      const t = i18n[currentLang];
+      const filtered = roomsData.filter(r => (activeCategory === 'all' || r.category === activeCategory) && r.maxGuests >= guests);
+      if (!filtered.length) {
+        grid.innerHTML = `
+          <div class="md:col-span-2 room-card p-10 text-center space-y-4">
+            <p class="text-muted">${t.emptyRoomsMsg}</p>
+            <button type="button" onclick="resetCategoryFilter()" class="border border-ink text-ink px-5 py-2.5 text-[13px] hover:bg-alabaster transition-colors">${t.resetFilterBtn}</button>
+          </div>`;
+        return;
+      }
+      grid.innerHTML = filtered.map(r => {
+        const idx = slideMap[r.id] || 0;
+        const fx = formatFxHint(r.price);
+        return `
+          <article class="room-card flex flex-col">
+            <div class="relative aspect-[4/3] overflow-hidden bg-alabaster touch-pan-y cursor-pointer" onclick="openDetailModal('${r.id}')" data-swipe-room="${r.id}" tabindex="0" onkeydown="if(event.key==='ArrowLeft')changeSlide('${r.id}',-1);if(event.key==='ArrowRight')changeSlide('${r.id}',1);">
+              <img id="img-${r.id}" src="${r.images[idx]}" width="900" height="675" decoding="async" onerror="this.src='https://placehold.co/800x600/EFECE6/1F1D1B?text=${encodeURIComponent(r.name)}'" loading="lazy" alt="${r.name} — Akbar Tower Semarang" class="slider-img w-full h-full object-cover">
+              <button type="button" onclick="event.stopPropagation();changeSlide('${r.id}', -1)" aria-label="Foto sebelumnya" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 bg-alabaster/90 text-ink hover:bg-ink hover:text-alabaster text-lg">‹</button>
+              <button type="button" onclick="event.stopPropagation();changeSlide('${r.id}', 1)" aria-label="Foto berikutnya" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 bg-alabaster/90 text-ink hover:bg-ink hover:text-alabaster text-lg">›</button>
+              <span id="cnt-${r.id}" class="absolute bottom-3 right-3 bg-ink/80 text-alabaster text-[11px] px-2 py-0.5">${idx + 1} / ${r.images.length}</span>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <h3 class="font-serif text-3xl text-ink font-normal cursor-pointer hover:text-terracotta transition-colors" onclick="openDetailModal('${r.id}')">${r.name}</h3>
+              <p class="text-[13px] text-muted mt-1">${r.size} · ${r.floor} · ${r.view} · ${r.bed}</p>
+              <p class="text-[12px] text-ink/80 mt-2.5 pb-4 border-b border-line leading-relaxed">${r.amenities[currentLang]}</p>
+              <div class="mt-auto pt-4 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                <div>
+                  <p class="font-serif text-2xl text-ink leading-none">${formatRp(r.price)}</p>
+                  <p class="text-[12px] text-muted mt-1">${t.sampleNettNight}</p>
+                  ${fx ? `<p class="text-[11px] text-muted mt-0.5">${fx}</p>` : ''}
+                </div>
+                <div class="flex items-center gap-4">
+                  <button type="button" onclick="openDetailModal('${r.id}')" class="text-[13px] text-ink underline underline-offset-4 hover:text-terracotta">${t.detailBtn}</button>
+                  <button type="button" ${!avValid ? 'disabled' : ''} onclick="openBookingModal('${r.id}')" class="btn-book px-5 py-2.5 text-[13px] font-medium">${t.selectRoomBtn}</button>
+                </div>
+              </div>
+            </div>
+          </article>`;
+      }).join('');
+      attachSwipeHandlers();
+    }
+
+    function changeSlide(id, dir) {
+      const r = roomsData.find(x => x.id === id);
+      const img = document.getElementById(`img-${id}`);
+      if (!r || !img) return;
+      slideMap[id] = (slideMap[id] + dir + r.images.length) % r.images.length;
+      img.classList.add('fading');
+      setTimeout(() => {
+        img.src = r.images[slideMap[id]];
+        document.getElementById(`cnt-${id}`).textContent = `${slideMap[id] + 1} / ${r.images.length}`;
+        img.classList.remove('fading');
+      }, 140);
+    }
+
+    function attachSwipeHandlers() {
+      document.querySelectorAll('[data-swipe-room]').forEach(el => {
+        let startX = 0;
+        el.addEventListener('touchstart', e => { startX = e.changedTouches[0].screenX; }, { passive: true });
+        el.addEventListener('touchend', e => {
+          const dx = e.changedTouches[0].screenX - startX;
+          if (Math.abs(dx) > 40) changeSlide(el.dataset.swipeRoom, dx < 0 ? 1 : -1);
+        }, { passive: true });
+      });
+    }
+
+    document.querySelectorAll('.filter-tab').forEach(btn => btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-tab').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeCategory = btn.dataset.cat;
+      renderRooms();
+    }));
+
+    [avIn, avOut, avGuests].forEach(el => el.addEventListener('change', validateAvailability));
+
+    function loadInteractiveMap() {
+      const container = document.getElementById('map-facade');
+      container.innerHTML = `<iframe title="Peta Lokasi Contoh Akbar Tower Semarang" src="https://www.google.com/maps?q=Jalan+Pandanaran+No+88+Semarang&output=embed" class="w-full h-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`;
+    }
+
+    const revealObs = new IntersectionObserver(entries => {
+      entries.forEach(en => { if (en.isIntersecting) en.target.classList.add('in-view'); });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+
+    const navObs = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if (en.isIntersecting) {
+          const id = en.target.id;
+          document.querySelectorAll('#desktop-nav .nav-link').forEach(a => {
+            a.classList.toggle('active', a.getAttribute('href') === `#${id}`);
+          });
+        }
+      });
+    }, { rootMargin: '-35% 0px -55% 0px' });
+    ['cerita', 'kamar', 'galeri', 'pengalaman', 'acara', 'lokasi'].forEach(id => {
+      const s = document.getElementById(id);
+      if (s) navObs.observe(s);
+    });
+
+    const mobileBar = document.getElementById('mobile-sticky-bar');
+    const heroEl = document.getElementById('hero');
+    function updateMobileBar() {
+      mobileBar.classList.toggle('visible', heroEl.getBoundingClientRect().bottom < 80 && !anyModalOpen());
+    }
+    window.addEventListener('scroll', updateMobileBar, { passive: true });
+
+    // DETAIL KAMAR (TUR VIRTUAL MINI)
+    function openDetailModal(id) {
+      const r = roomsData.find(x => x.id === id);
+      if (!r) return;
+      activeDetailRoom = r;
+      activeDetailImgIdx = 0;
+      activeDetailRate = 'room-only';
+      pageReturnFocusEl = document.activeElement;
+
+      renderDetailGallery();
+      document.getElementById('d-title').textContent = r.name;
+      document.getElementById('d-meta').textContent = `${r.size} · ${r.floor} · ${r.view} · ${r.bed} · ${r.occupancy[currentLang]}`;
+      document.getElementById('d-atmosphere').textContent = `“${r.atmosphere[currentLang]}”`;
+
+      const t = i18n[currentLang];
+      document.getElementById('d-grouped-specs').innerHTML = `
+        <div>
+          <strong class="block text-ink mb-1.5">${t.specSleep}</strong>
+          <ul class="text-muted space-y-1">${r.specs.sleep[currentLang].map(s => `<li>• ${s}</li>`).join('')}</ul>
+        </div>
+        <div>
+          <strong class="block text-ink mb-1.5">${t.specBath}</strong>
+          <ul class="text-muted space-y-1">${r.specs.bath[currentLang].map(s => `<li>• ${s}</li>`).join('')}</ul>
+        </div>
+        <div>
+          <strong class="block text-ink mb-1.5">${t.specWork}</strong>
+          <ul class="text-muted space-y-1">${r.specs.work[currentLang].map(s => `<li>• ${s}</li>`).join('')}</ul>
+        </div>
+      `;
+
+      document.getElementById('d-policies').innerHTML = `
+        <span>• Check-in 14.00 / Check-out 12.00</span>
+        <span>• ${currentLang === 'en' ? 'Non-smoking' : currentLang === 'zh' ? '禁烟' : 'Bebas rokok'}</span>
+        <span>• ${currentLang === 'en' ? 'Deposit Rp 300k/night' : currentLang === 'zh' ? '押金 Rp 30万/晚' : 'Deposit Rp 300rb/mlm'}</span>
+      `;
+
+      setDetailRate('room-only');
+
+      document.getElementById('d-book-btn').onclick = () => {
+        selectedRate = activeDetailRate;
+        document.querySelectorAll('#rate-cards .rate-card').forEach(c => c.classList.toggle('active', c.dataset.rate === selectedRate));
+        closeDetailModal(false);
+        openBookingModal(r.id, false);
+      };
+
+      detailModal.classList.add('open');
+      updateMobileBar();
+      document.body.style.overflow = 'hidden';
+      setTimeout(() => document.getElementById('d-close-btn').focus(), 40);
+    }
+
+    function renderDetailGallery() {
+      if (!activeDetailRoom) return;
+      const imgs = activeDetailRoom.images;
+      const mainImg = document.getElementById('d-img');
+      mainImg.src = imgs[activeDetailImgIdx];
+      mainImg.alt = `${activeDetailRoom.name} (${activeDetailImgIdx + 1}/${imgs.length})`;
+      document.getElementById('d-img-counter').textContent = `${activeDetailImgIdx + 1} / ${imgs.length}`;
+      document.getElementById('d-thumbs').innerHTML = imgs.map((src, i) => `
+        <button type="button" onclick="selectDetailImage(${i})" class="shrink-0 w-20 aspect-[4/3] overflow-hidden border-2 ${i === activeDetailImgIdx ? 'border-terracotta' : 'border-transparent opacity-70 hover:opacity-100'} transition-all">
+          <img src="${src}" alt="" class="w-full h-full object-cover">
+        </button>
+      `).join('');
+    }
+
+    function selectDetailImage(idx) {
+      activeDetailImgIdx = idx;
+      renderDetailGallery();
+    }
+
+    function stepDetailGallery(dir) {
+      if (!activeDetailRoom) return;
+      const len = activeDetailRoom.images.length;
+      activeDetailImgIdx = (activeDetailImgIdx + dir + len) % len;
+      renderDetailGallery();
+    }
+
+    function setDetailRate(rate) {
+      activeDetailRate = rate;
+      document.querySelectorAll('#d-rate-toggle .rate-card').forEach(c => c.classList.toggle('active', c.dataset.drate === rate));
+      if (!activeDetailRoom) return;
+      const total = activeDetailRoom.price + (rate === 'breakfast' ? 150000 : 0);
+      const rateName = rate === 'breakfast' ? 'With Breakfast' : 'Room Only';
+      document.getElementById('d-price').textContent = `${formatRp(total)} nett`;
+      document.getElementById('d-price-fx').textContent = formatFxHint(total) || `${rateName} / malam`;
+      const waMsg = `Halo Akbar Tower Semarang (Demo), saya tertarik dengan kamar *${activeDetailRoom.name}* paket *${rateName}* (${formatRp(total)} nett/malam) untuk tanggal ${avIn.value} s/d ${avOut.value}. Masih tersedia?`;
+      document.getElementById('d-wa-btn').href = `https://wa.me/6287752752127?text=${encodeURIComponent(waMsg)}`;
+    }
+
+    function closeDetailModal(restore = true) {
+      detailModal.classList.remove('open');
+      updateMobileBar();
+      if (!anyModalOpen()) document.body.style.overflow = '';
+      if (restore && pageReturnFocusEl) pageReturnFocusEl.focus();
+    }
+
+    function openBookingModal(roomId = null, saveFocus = true) {
+      if (saveFocus) pageReturnFocusEl = document.activeElement;
+      document.getElementById('mobile-menu').classList.add('hidden');
+      document.getElementById('booking-form-view').classList.remove('hidden');
+      document.getElementById('receipt-view').classList.add('hidden');
+      if (roomId) bRoom.value = roomId;
+      document.getElementById('b-guests').value = avGuests.value;
+      fitRooms();
+      bIn.value = avIn.value;
+      bOut.value = avOut.value;
+      calculateBooking();
+      bookingModal.classList.add('open');
+      updateMobileBar();
+      document.body.style.overflow = 'hidden';
+      setTimeout(() => document.getElementById('b-name').focus(), 40);
+    }
+    function closeBookingModal() {
+      bookingModal.classList.remove('open');
+      updateMobileBar();
+      if (!anyModalOpen()) document.body.style.overflow = '';
+      if (pageReturnFocusEl) pageReturnFocusEl.focus();
+    }
+
+    function openLegalModal(type) {
+      pageReturnFocusEl = document.activeElement;
+      const doc = i18n[currentLang].legalDocs[type];
+      document.getElementById('legal-title').textContent = doc[0];
+      document.getElementById('legal-body').textContent = doc[1];
+      legalModal.classList.add('open');
+      updateMobileBar();
+      document.body.style.overflow = 'hidden';
+      setTimeout(() => document.getElementById('legal-close-btn').focus(), 40);
+    }
+    function closeLegalModal() {
+      legalModal.classList.remove('open');
+      updateMobileBar();
+      if (!anyModalOpen()) document.body.style.overflow = '';
+      if (pageReturnFocusEl) pageReturnFocusEl.focus();
+    }
+
+    [detailModal, infoModal, bookingModal, legalModal, lightboxModal].forEach(m => m.addEventListener('click', e => {
+      if (e.target === m) {
+        if (m === detailModal) closeDetailModal();
+        if (m === infoModal) closeInfoModal();
+        if (m === bookingModal) closeBookingModal();
+        if (m === legalModal) closeLegalModal();
+        if (m === lightboxModal) closeLightbox();
+      }
+    }));
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        if (lightboxModal.classList.contains('open')) closeLightbox();
+        else if (bookingModal.classList.contains('open')) closeBookingModal();
+        else if (detailModal.classList.contains('open')) closeDetailModal();
+        else if (infoModal.classList.contains('open')) closeInfoModal();
+        else if (legalModal.classList.contains('open')) closeLegalModal();
+      }
+    });
+
+    function trapFocus(modal, e) {
+      if (e.key !== 'Tab') return;
+      const focusable = modal.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])');
+      if (!focusable.length) return;
+      const first = focusable[0], last = focusable[focusable.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+    [detailModal, infoModal, bookingModal, legalModal, lightboxModal].forEach(m => m.addEventListener('keydown', e => trapFocus(m, e)));
+
+    function fitRooms() {
+      const g = Number(document.getElementById('b-guests').value) || 1;
+      const available = roomsData.filter(r => r.maxGuests >= g);
+      Array.from(bRoom.options).forEach(o => {
+        const r = roomsData.find(x => x.id === o.value);
+        o.disabled = !r || r.maxGuests < g;
+      });
+      if (available.length > 0 && bRoom.selectedOptions[0] && bRoom.selectedOptions[0].disabled) {
+        bRoom.value = available[0].id;
+      }
+    }
+    document.getElementById('b-guests').addEventListener('change', () => { fitRooms(); calculateBooking(); });
+
+    document.querySelectorAll('#rate-cards .rate-card').forEach(card => card.addEventListener('click', () => {
+      document.querySelectorAll('#rate-cards .rate-card').forEach(c => c.classList.remove('active'));
+      card.classList.add('active');
+      selectedRate = card.dataset.rate;
+      calculateBooking();
+    }));
+
+    document.querySelectorAll('.pay-tab').forEach(tab => tab.addEventListener('click', () => {
+      document.querySelectorAll('.pay-tab').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      selectedPayment = tab.dataset.pay;
+    }));
+
+    function calculateBooking() {
+      const r = roomsData.find(x => x.id === bRoom.value) || roomsData[0];
+      const qty = parseInt(bQty.value, 10) || 1;
+      const nights = calculateNights(bIn.value, bOut.value);
+      const t = i18n[currentLang];
+      if (nights <= 0 || bIn.value < getLocalDateString(new Date())) {
+        bDateError.textContent = t.errInvalidDates;
+        bDateError.classList.remove('hidden');
+        bSubmitBtn.disabled = true;
+        document.getElementById('sum-total').textContent = 'Rp 0';
+        return { valid: false, r, qty, nights: 0, totalNett: 0, deposit: 0 };
+      }
+      bDateError.classList.add('hidden');
+      bSubmitBtn.disabled = false;
+
+      const base = r.price * nights * qty;
+      const wkNights = countWeekendNights(bIn.value, nights);
+      const wkFee = wkNights * 100000 * qty;
+      const bf = selectedRate === 'breakfast' ? 150000 * nights * qty : 0;
+      const addons = Array.from(document.querySelectorAll('.addon-cb:checked')).reduce((s, cb) => s + Number(cb.value), 0);
+
+      const roomSubtotal = base + wkFee;
+      const nonRefDisc = selectedRate === 'non-ref' ? Math.round(roomSubtotal * 0.1) : 0;
+      const promoInput = bPromo.value.trim().toUpperCase();
+      const promoFeedback = document.getElementById('promo-feedback');
+      let promoDisc = 0;
+      if (!promoInput) {
+        promoFeedback.textContent = '';
+      } else if (promoInput === 'SEMARANG10') {
+        promoDisc = Math.round((roomSubtotal - nonRefDisc) * 0.1);
+        promoFeedback.textContent = t.promoOk;
+        promoFeedback.className = 'text-[11px] mt-1 min-h-[16px] text-emerald-700';
+      } else {
+        promoFeedback.textContent = t.promoBad;
+        promoFeedback.className = 'text-[11px] mt-1 min-h-[16px] text-red-700';
+      }
+      const totalDisc = nonRefDisc + promoDisc;
+
+      const totalNett = (roomSubtotal - totalDisc) + bf + addons;
+      const tax = Math.round(totalNett - (totalNett / 1.21));
+      const deposit = Math.min(1500000, 300000 * nights * qty);
+
+      document.getElementById('sum-nights-label').textContent = `${r.name} × ${qty} × ${nights} ${t.nightUnit}`;
+      document.getElementById('sum-base').textContent = formatRp(base);
+      const wkRow = document.getElementById('sum-weekend-row');
+      wkRow.classList.toggle('hidden', wkFee <= 0); wkRow.classList.toggle('flex', wkFee > 0);
+      document.getElementById('sum-weekend').textContent = formatRp(wkFee);
+      const bfRow = document.getElementById('sum-bf-row');
+      bfRow.classList.toggle('hidden', bf <= 0); bfRow.classList.toggle('flex', bf > 0);
+      document.getElementById('sum-bf').textContent = formatRp(bf);
+      const addRow = document.getElementById('sum-addon-row');
+      addRow.classList.toggle('hidden', addons <= 0); addRow.classList.toggle('flex', addons > 0);
+      document.getElementById('sum-addon').textContent = formatRp(addons);
+      const dRow = document.getElementById('sum-disc-row');
+      dRow.classList.toggle('hidden', totalDisc <= 0); dRow.classList.toggle('flex', totalDisc > 0);
+      document.getElementById('sum-disc').textContent = `- ${formatRp(totalDisc)}`;
+      document.getElementById('sum-tax').textContent = formatRp(tax);
+      document.getElementById('sum-total').textContent = formatRp(totalNett);
+      document.getElementById('sum-total-fx').textContent = formatFxHint(totalNett);
+      document.getElementById('sum-deposit').textContent = formatRp(deposit);
+
+      return { valid: true, r, qty, nights, totalNett, deposit };
+    }
+
+    [bRoom, bQty, bIn, bOut, bPromo].forEach(el => {
+      el.addEventListener('change', calculateBooking);
+      el.addEventListener('input', calculateBooking);
+    });
+    document.querySelectorAll('.addon-cb').forEach(cb => cb.addEventListener('change', calculateBooking));
+
+    document.getElementById('booking-form').addEventListener('submit', e => {
+      e.preventDefault();
+      const info = calculateBooking();
+      if (!info.valid) return;
+      const t = i18n[currentLang];
+      const name = document.getElementById('b-name').value.trim();
+      const contact = document.getElementById('b-contact').value.trim();
+      const guests = document.getElementById('b-guests').value;
+      const rateLabel = selectedRate === 'breakfast' ? t.rateBfTitle : selectedRate === 'non-ref' ? t.rateNonRefTitle : t.rateRoomOnlyTitle;
+      const arrival = document.getElementById('b-arrival').value.trim() || '-';
+      const pillow = document.getElementById('b-pillow').value;
+      const occasion = document.getElementById('b-occasion').value;
+      const code = 'AT-' + new Date().getFullYear() + '-' + Math.floor(1000 + Math.random() * 9000);
+      const chosenAddons = Array.from(document.querySelectorAll('.addon-cb:checked')).map(cb => {
+        const k = cb.dataset.addonKey;
+        return k === 'airport' ? t.addonAirport : k === 'spa' ? t.addonSpa : t.addonLate;
+      }).join(', ') || '-';
+
+      document.getElementById('rec-code').textContent = code;
+      document.getElementById('rec-name').textContent = `${name} (${contact})`;
+      document.getElementById('rec-room').textContent = `${info.r.name} × ${info.qty} · ${guests} · ${rateLabel}`;
+      document.getElementById('rec-dates').textContent = `${bIn.value} → ${bOut.value} (${info.nights} ${t.nightUnit})`;
+      document.getElementById('rec-pay').textContent = `${selectedPayment} ${t.simLabel}`;
+      document.getElementById('rec-total').textContent = formatRp(info.totalNett);
+
+      const greeting = currentLang === 'en'
+        ? `Hello Akbar Tower Semarang (DEMO SIMULATION), I would like to book:`
+        : currentLang === 'zh'
+          ? `您好 Akbar Tower Semarang（演示模拟），我想预订：`
+          : `Halo Akbar Tower Semarang (SIMULASI DEMO), saya ingin memesan:`;
+
+      const msg = [
+        greeting,
+        `• Status: ${t.recStatus}`,
+        `• Code: ${code}`,
+        `• Name: ${name} (${contact})`,
+        `• Room: ${info.r.name} × ${info.qty} (${guests} guests)`,
+        `• Rate: ${rateLabel}`,
+        `• Dates: ${bIn.value} → ${bOut.value} (${info.nights} ${t.nightUnit})`,
+        `• Add-ons: ${chosenAddons}`,
+        `• Arrival: ${arrival} | Pillow: ${pillow} | Occasion: ${occasion}`,
+        `• Payment: ${selectedPayment} ${t.simLabel}`,
+        `• Total nett: ${formatRp(info.totalNett)}`,
+        `• Deposit: ${formatRp(info.deposit)}`
+      ].join('\n');
+      document.getElementById('rec-wa').href = `https://wa.me/6287752752127?text=${encodeURIComponent(msg)}`;
+
+      document.getElementById('booking-form-view').classList.add('hidden');
+      document.getElementById('receipt-view').classList.remove('hidden');
+    });
+
+    document.getElementById('mice-form').addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('m-name').value.trim();
+      const contact = document.getElementById('m-contact').value.trim();
+      const type = document.getElementById('m-type').value;
+      const date = document.getElementById('m-date').value || '-';
+      const pax = document.getElementById('m-pax').value;
+
+      const greeting = currentLang === 'en'
+        ? `Hello Akbar Tower Events Team (DEMO SIMULATION),`
+        : currentLang === 'zh'
+          ? `您好 Akbar Tower 活动团队（演示模拟），`
+          : `Halo Tim Acara Akbar Tower Semarang (SIMULASI DEMO),`;
+
+      const msg = [
+        greeting,
+        `• Name / Company: ${name}`,
+        `• Contact: ${contact}`,
+        `• Event: ${type}`,
+        `• Date: ${date}`,
+        `• Guests: ${pax}`
+      ].join('\n');
+
+      const waUrl = `https://wa.me/6287752752127?text=${encodeURIComponent(msg)}`;
+      const res = document.getElementById('mice-result');
+      res.textContent = '';
+      const span = document.createElement('span');
+      span.textContent = currentLang === 'en' ? 'Ready to send (simulated): ' : currentLang === 'zh' ? '已准备好发送（模拟）：' : 'Ringkasan siap dikirim (simulasi): ';
+      const link = document.createElement('a');
+      link.href = waUrl;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      link.className = 'underline font-medium text-ink';
+      link.textContent = currentLang === 'en' ? 'Open WhatsApp now ↗' : currentLang === 'zh' ? '立即打开 WhatsApp ↗' : 'Buka WhatsApp sekarang ↗';
+      res.appendChild(span);
+      res.appendChild(link);
+      res.classList.remove('hidden');
+    });
+
+    document.querySelectorAll('.acc-btn').forEach(btn => btn.addEventListener('click', () => {
+      const content = btn.nextElementSibling;
+      const icon = btn.querySelector('.acc-icon');
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      content.style.maxHeight = expanded ? null : content.scrollHeight + 'px';
+      icon.textContent = expanded ? '+' : '−';
+    }));
+
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    menuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(!isHidden));
+    });
+    document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }));
+
+    let cookieOk = false;
+    try { cookieOk = Boolean(localStorage.getItem('akbar_cookie_ok')); } catch (e) {}
+    if (!cookieOk) document.getElementById('cookie-banner').classList.remove('hidden');
+    function dismissCookie() {
+      try { localStorage.setItem('akbar_cookie_ok', '1'); } catch (e) {}
+      document.getElementById('cookie-banner').classList.add('hidden');
+    }
+
+    document.getElementById('copyright-year').textContent = new Date().getFullYear();
+    initDates();
+    setLanguage(currentLang);
+    updateMobileBar();
+  </script>
+</body>
+</html>
